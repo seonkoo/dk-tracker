@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "benchmark": "中证全指",
   "stocks": [
     {
@@ -17,7 +17,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 54.82,
+      "mktcap": 55.92,
       "net_inflow": -0.21811896
     },
     {
@@ -35,7 +35,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 183.6,
+      "mktcap": 181.13,
       "net_inflow": -0.08630039
     },
     {
@@ -53,7 +53,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 73.45,
+      "mktcap": 72.52,
       "net_inflow": -0.61414632
     },
     {
@@ -71,7 +71,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 303.38,
+      "mktcap": 293.54,
       "net_inflow": -1.11588752
     },
     {
@@ -89,7 +89,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 56.02,
+      "mktcap": 53.88,
       "net_inflow": -0.53181816
     },
     {
@@ -107,7 +107,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 85.21,
+      "mktcap": 78.64,
       "net_inflow": -3.39840111
     },
     {
@@ -125,7 +125,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 61.24,
+      "mktcap": 60.3,
       "net_inflow": 0.06136895
     },
     {
@@ -143,7 +143,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 169.86,
+      "mktcap": 161.96,
       "net_inflow": -0.28556302
     },
     {
@@ -161,7 +161,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 242.99,
+      "mktcap": 241.57,
       "net_inflow": -2.28950336
     },
     {
@@ -179,7 +179,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 56.36,
+      "mktcap": 54.2,
       "net_inflow": -0.384863
     },
     {
@@ -197,7 +197,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 62.99,
+      "mktcap": 66.63,
       "net_inflow": 0.92222316
     },
     {
@@ -215,7 +215,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 24.8,
+      "mktcap": 22.5,
       "net_inflow": 0.0095446
     },
     {
@@ -233,7 +233,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 301.61,
+      "mktcap": 292.95,
       "net_inflow": -0.91911741
     },
     {
@@ -251,7 +251,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 21.14,
+      "mktcap": 20.91,
       "net_inflow": -0.00903721
     },
     {
@@ -269,7 +269,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 24.08,
+      "mktcap": 25.03,
       "net_inflow": 0.002015
     },
     {
@@ -287,7 +287,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 26.47,
+      "mktcap": 25.7,
       "net_inflow": -0.03703499
     },
     {
@@ -305,7 +305,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 33.74,
+      "mktcap": 33.27,
       "net_inflow": 0.01031105
     },
     {
@@ -323,7 +323,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 226.59,
+      "mktcap": 227.75,
       "net_inflow": 0.04598589
     },
     {
@@ -341,7 +341,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 172.73,
+      "mktcap": 171.26,
       "net_inflow": -0.00346298
     },
     {
@@ -359,7 +359,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 46.05,
+      "mktcap": 46.56,
       "net_inflow": -0.001897
     },
     {
@@ -377,7 +377,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 135.83,
+      "mktcap": 141.43,
       "net_inflow": 0.39403398
     },
     {
@@ -395,7 +395,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 47.99,
+      "mktcap": 45.89,
       "net_inflow": 0.14234402
     },
     {
@@ -413,7 +413,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 61.72,
+      "mktcap": 60.0,
       "net_inflow": -0.15052566
     },
     {
@@ -431,7 +431,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 22.82,
+      "mktcap": 22.33,
       "net_inflow": -0.02404534
     },
     {
@@ -449,7 +449,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 29.39,
+      "mktcap": 28.86,
       "net_inflow": 0.0136982
     },
     {
@@ -467,7 +467,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 98.93,
+      "mktcap": 98.09,
       "net_inflow": 0.02144828
     },
     {
@@ -485,7 +485,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 52.56,
+      "mktcap": 50.77,
       "net_inflow": 0.1311509
     },
     {
@@ -503,7 +503,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 48.48,
+      "mktcap": 47.51,
       "net_inflow": 0.00045145
     },
     {
@@ -521,7 +521,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 70.65,
+      "mktcap": 68.73,
       "net_inflow": -0.06877782
     },
     {
@@ -539,7 +539,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 208.79,
+      "mktcap": 192.01,
       "net_inflow": 1.33411048
     },
     {
@@ -557,7 +557,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 59.56,
+      "mktcap": 57.79,
       "net_inflow": -0.16454369
     },
     {
@@ -575,7 +575,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 74.93,
+      "mktcap": 70.9,
       "net_inflow": -0.26413144
     },
     {
@@ -593,7 +593,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 23.58,
+      "mktcap": 24.33,
       "net_inflow": 0.00098237
     },
     {
@@ -611,7 +611,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 88.02,
+      "mktcap": 86.78,
       "net_inflow": -0.00390084
     },
     {
@@ -629,7 +629,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 225.48,
+      "mktcap": 222.49,
       "net_inflow": -0.04023867
     },
     {
@@ -647,7 +647,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 101.06,
+      "mktcap": 98.48,
       "net_inflow": -0.07919259
     },
     {
@@ -665,7 +665,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 20.34,
+      "mktcap": 19.61,
       "net_inflow": 0.0058918
     },
     {
@@ -683,7 +683,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 148.67,
+      "mktcap": 143.17,
       "net_inflow": -0.42426795
     },
     {
@@ -701,7 +701,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 31.87,
+      "mktcap": 30.81,
       "net_inflow": -0.00507071
     },
     {
@@ -719,7 +719,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 32.0,
+      "mktcap": 32.56,
       "net_inflow": 0.04374301
     },
     {
@@ -737,7 +737,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 37.57,
+      "mktcap": 36.26,
       "net_inflow": 0.03226807
     },
     {
@@ -755,7 +755,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 37.1,
+      "mktcap": 36.38,
       "net_inflow": -0.01634041
     },
     {
@@ -773,7 +773,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 85.87,
+      "mktcap": 82.63,
       "net_inflow": 0.02684198
     },
     {
@@ -791,7 +791,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 36.16,
+      "mktcap": 35.34,
       "net_inflow": 0.00986923
     },
     {
@@ -809,7 +809,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 68.99,
+      "mktcap": 67.76,
       "net_inflow": 0.0072384
     },
     {
@@ -827,7 +827,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 60.22,
+      "mktcap": 60.38,
       "net_inflow": -0.08854589
     },
     {
@@ -845,7 +845,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 32.64,
+      "mktcap": 32.04,
       "net_inflow": -0.03724299
     },
     {
@@ -863,7 +863,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 28.47,
+      "mktcap": 27.81,
       "net_inflow": 0.02011175
     },
     {
@@ -881,7 +881,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 102.11,
+      "mktcap": 97.59,
       "net_inflow": 0.05448085
     },
     {
@@ -899,7 +899,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 58.53,
+      "mktcap": 57.37,
       "net_inflow": -0.04690427
     },
     {
@@ -917,7 +917,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 57.39,
+      "mktcap": 56.48,
       "net_inflow": 0.05537654
     },
     {
@@ -935,7 +935,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 50.79,
+      "mktcap": 48.93,
       "net_inflow": 0.1496842
     },
     {
@@ -953,7 +953,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 54.38,
+      "mktcap": 52.43,
       "net_inflow": -0.13386327
     },
     {
@@ -971,7 +971,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 29.4,
+      "mktcap": 28.88,
       "net_inflow": 0.0383449
     },
     {
@@ -989,7 +989,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 41.44,
+      "mktcap": 41.02,
       "net_inflow": 0.0261129
     },
     {
@@ -1007,7 +1007,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 41.8,
+      "mktcap": 40.36,
       "net_inflow": -0.42313118
     },
     {
@@ -1025,7 +1025,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 42.46,
+      "mktcap": 41.43,
       "net_inflow": -0.00855108
     },
     {
@@ -1043,7 +1043,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 49.0,
+      "mktcap": 48.27,
       "net_inflow": -0.04624489
     },
     {
@@ -1061,7 +1061,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 18.74,
+      "mktcap": 17.87,
       "net_inflow": -0.0726244
     },
     {
@@ -1079,7 +1079,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 48.76,
+      "mktcap": 47.6,
       "net_inflow": -0.01806873
     },
     {
@@ -1097,7 +1097,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 379.13,
+      "mktcap": 380.62,
       "net_inflow": -0.12857378
     },
     {
@@ -1115,7 +1115,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 42.23,
+      "mktcap": 41.55,
       "net_inflow": -0.00604233
     },
     {
@@ -1133,7 +1133,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 30.28,
+      "mktcap": 29.92,
       "net_inflow": -0.11998611
     },
     {
@@ -1151,7 +1151,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 50.67,
+      "mktcap": 48.75,
       "net_inflow": 0.02553179
     },
     {
@@ -1169,7 +1169,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 54.92,
+      "mktcap": 54.84,
       "net_inflow": -0.00282771
     },
     {
@@ -1187,7 +1187,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 44.87,
+      "mktcap": 43.15,
       "net_inflow": -0.04600232
     },
     {
@@ -1205,7 +1205,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-10-05",
-      "mktcap": 617.67,
+      "mktcap": 608.1,
       "net_inflow": -0.3188648
     },
     {
@@ -1223,7 +1223,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 156.73,
+      "mktcap": 154.23,
       "net_inflow": -0.01991469
     },
     {
@@ -1241,7 +1241,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 120.05,
+      "mktcap": 117.8,
       "net_inflow": 0.02545662
     },
     {
@@ -1259,7 +1259,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-21",
-      "mktcap": 1302.41,
+      "mktcap": 1298.18,
       "net_inflow": -0.26363809
     },
     {
@@ -1277,7 +1277,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 189.71,
+      "mktcap": 185.22,
       "net_inflow": 0.04214864
     },
     {
@@ -1295,7 +1295,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 50.79,
+      "mktcap": 49.16,
       "net_inflow": -0.27282692
     },
     {
@@ -1313,7 +1313,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 42.15,
+      "mktcap": 41.15,
       "net_inflow": -0.03599653
     },
     {
@@ -1331,7 +1331,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 39.97,
+      "mktcap": 37.64,
       "net_inflow": 0.24758331
     },
     {
@@ -1349,7 +1349,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 81.4,
+      "mktcap": 79.49,
       "net_inflow": 0.03667519
     },
     {
@@ -1367,7 +1367,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 335.66,
+      "mktcap": 335.74,
       "net_inflow": -0.54174961
     },
     {
@@ -1385,7 +1385,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 44.35,
+      "mktcap": 41.16,
       "net_inflow": 0.52527228
     },
     {
@@ -1403,7 +1403,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 142.31,
+      "mktcap": 138.45,
       "net_inflow": -0.20275002
     },
     {
@@ -1421,7 +1421,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 90.83,
+      "mktcap": 87.6,
       "net_inflow": -0.14575043
     },
     {
@@ -1439,7 +1439,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 98.48,
+      "mktcap": 99.14,
       "net_inflow": -0.96764373
     },
     {
@@ -1457,7 +1457,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 17.37,
+      "mktcap": 16.59,
       "net_inflow": 0.0045761
     },
     {
@@ -1475,7 +1475,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 7864.38,
+      "mktcap": 7855.54,
       "net_inflow": -1.00797939
     },
     {
@@ -1493,7 +1493,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 18.26,
+      "mktcap": 17.9,
       "net_inflow": 0.01537908
     },
     {
@@ -1511,7 +1511,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-18",
-      "mktcap": 6881.45,
+      "mktcap": 6977.52,
       "net_inflow": -0.92413317
     },
     {
@@ -1529,7 +1529,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 253.49,
+      "mktcap": 254.16,
       "net_inflow": 0.16366425
     },
     {
@@ -1547,7 +1547,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-18",
-      "mktcap": 888.38,
+      "mktcap": 894.31,
       "net_inflow": -0.15722033
     },
     {
@@ -1565,7 +1565,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 53.72,
+      "mktcap": 52.76,
       "net_inflow": 0.07499612
     },
     {
@@ -1583,7 +1583,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 177.35,
+      "mktcap": 178.6,
       "net_inflow": 0.13616466
     },
     {
@@ -1601,7 +1601,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 37.12,
+      "mktcap": 35.62,
       "net_inflow": -0.06147073
     },
     {
@@ -1619,7 +1619,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 48.8,
+      "mktcap": 47.72,
       "net_inflow": -0.06026243
     },
     {
@@ -1637,7 +1637,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 92.8,
+      "mktcap": 96.13,
       "net_inflow": 0.35182858
     },
     {
@@ -1655,7 +1655,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 65.22,
+      "mktcap": 65.08,
       "net_inflow": 0.08837797
     },
     {
@@ -1673,7 +1673,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 148.97,
+      "mktcap": 145.83,
       "net_inflow": 0.07990257
     },
     {
@@ -1691,7 +1691,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 45.42,
+      "mktcap": 44.71,
       "net_inflow": 0.00960549
     },
     {
@@ -1709,7 +1709,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 1303.93,
+      "mktcap": 1299.93,
       "net_inflow": 0.07261807
     },
     {
@@ -1727,7 +1727,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 28.67,
+      "mktcap": 28.05,
       "net_inflow": 0.02218285
     },
     {
@@ -1745,7 +1745,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 294.69,
+      "mktcap": 292.06,
       "net_inflow": -0.4126582
     },
     {
@@ -1763,7 +1763,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 215.15,
+      "mktcap": 205.21,
       "net_inflow": -0.10062692
     },
     {
@@ -1781,7 +1781,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 40.83,
+      "mktcap": 39.79,
       "net_inflow": -0.10493799
     },
     {
@@ -1799,7 +1799,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 52.22,
+      "mktcap": 51.18,
       "net_inflow": 0.08634714
     },
     {
@@ -1817,7 +1817,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 69.64,
+      "mktcap": 69.38,
       "net_inflow": 0.04183773
     },
     {
@@ -1835,7 +1835,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 58.1,
+      "mktcap": 56.99,
       "net_inflow": 0.02124704
     },
     {
@@ -1853,7 +1853,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 130.53,
+      "mktcap": 123.68,
       "net_inflow": 0.28782042
     },
     {
@@ -1871,7 +1871,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 77.88,
+      "mktcap": 78.87,
       "net_inflow": -2.48343249
     },
     {
@@ -1889,7 +1889,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 174.66,
+      "mktcap": 182.86,
       "net_inflow": 0.65795402
     },
     {
@@ -1907,7 +1907,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-14",
-      "mktcap": 10830.44,
+      "mktcap": 10756.1,
       "net_inflow": -1.48425164
     },
     {
@@ -1925,7 +1925,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 20.52,
+      "mktcap": 19.9,
       "net_inflow": -0.00901779
     },
     {
@@ -1943,7 +1943,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 66.04,
+      "mktcap": 65.69,
       "net_inflow": 0.03249435
     },
     {
@@ -1961,7 +1961,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 32.49,
+      "mktcap": 31.68,
       "net_inflow": -0.02039259
     },
     {
@@ -1979,7 +1979,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-16",
-      "mktcap": 31679.81,
+      "mktcap": 32098.37,
       "net_inflow": -1.89796109
     },
     {
@@ -1997,7 +1997,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 98.01,
+      "mktcap": 96.39,
       "net_inflow": -0.03279777
     },
     {
@@ -2015,7 +2015,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 113.94,
+      "mktcap": 119.33,
       "net_inflow": -0.09929923
     },
     {
@@ -2033,7 +2033,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 24.01,
+      "mktcap": 23.22,
       "net_inflow": -0.01426553
     },
     {
@@ -2051,7 +2051,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-18",
-      "mktcap": 23.8,
+      "mktcap": 22.72,
       "net_inflow": -0.0121764
     },
     {
@@ -2069,7 +2069,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 60.75,
+      "mktcap": 60.65,
       "net_inflow": 0.09391374
     },
     {
@@ -2087,7 +2087,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 18.63,
+      "mktcap": 17.98,
       "net_inflow": -0.00242556
     },
     {
@@ -2123,7 +2123,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 42.19,
+      "mktcap": 40.78,
       "net_inflow": 0.00215189
     },
     {
@@ -2141,7 +2141,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 134.71,
+      "mktcap": 130.63,
       "net_inflow": -0.03619099
     },
     {
@@ -2159,7 +2159,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 94.8,
+      "mktcap": 95.22,
       "net_inflow": -0.09043707
     },
     {
@@ -2177,7 +2177,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 2393.75,
+      "mktcap": 2383.55,
       "net_inflow": -0.66864569
     },
     {
@@ -2213,7 +2213,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 1094.57,
+      "mktcap": 1102.56,
       "net_inflow": -0.39968669
     },
     {
@@ -2231,7 +2231,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 40.79,
+      "mktcap": 40.34,
       "net_inflow": 0.00871507
     },
     {
@@ -2249,7 +2249,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 210.0,
+      "mktcap": 200.3,
       "net_inflow": 1.2733825
     },
     {
@@ -2267,7 +2267,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 58.37,
+      "mktcap": 57.12,
       "net_inflow": -0.03703645
     },
     {
@@ -2285,7 +2285,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 32.11,
+      "mktcap": 31.52,
       "net_inflow": -0.06124511
     },
     {
@@ -2321,7 +2321,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 58.36,
+      "mktcap": 59.36,
       "net_inflow": 0.23344257
     },
     {
@@ -2339,7 +2339,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 68.26,
+      "mktcap": 65.79,
       "net_inflow": 0.09673108
     },
     {
@@ -2357,7 +2357,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 28.83,
+      "mktcap": 28.08,
       "net_inflow": -0.00409301
     },
     {
@@ -2375,7 +2375,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 726.43,
+      "mktcap": 709.65,
       "net_inflow": -2.01786761
     },
     {
@@ -2393,7 +2393,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 27.18,
+      "mktcap": 26.37,
       "net_inflow": -0.03169594
     },
     {
@@ -2411,7 +2411,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 83.28,
+      "mktcap": 82.41,
       "net_inflow": -0.08294185
     },
     {
@@ -2429,7 +2429,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 73.6,
+      "mktcap": 72.74,
       "net_inflow": -0.00491039
     },
     {
@@ -2447,7 +2447,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 42.5,
+      "mktcap": 41.57,
       "net_inflow": -0.03620304
     },
     {
@@ -2465,7 +2465,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 20.62,
+      "mktcap": 20.14,
       "net_inflow": 0.00544592
     },
     {
@@ -2483,7 +2483,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 84.53,
+      "mktcap": 82.02,
       "net_inflow": -0.34230427
     },
     {
@@ -2501,7 +2501,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 116.09,
+      "mktcap": 115.79,
       "net_inflow": 0.02947337
     },
     {
@@ -2519,7 +2519,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 65.4,
+      "mktcap": 63.97,
       "net_inflow": -0.02314189
     },
     {
@@ -2537,7 +2537,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 27.98,
+      "mktcap": 27.52,
       "net_inflow": -0.02088739
     },
     {
@@ -2555,7 +2555,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-18",
-      "mktcap": 696.47,
+      "mktcap": 690.63,
       "net_inflow": -0.09517773
     },
     {
@@ -2573,7 +2573,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 33.87,
+      "mktcap": 33.04,
       "net_inflow": -0.05142571
     },
     {
@@ -2591,7 +2591,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 62.6,
+      "mktcap": 61.24,
       "net_inflow": -0.1107824
     },
     {
@@ -2609,7 +2609,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 19.11,
+      "mktcap": 18.46,
       "net_inflow": 0.00170162
     },
     {
@@ -2627,7 +2627,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 899.36,
+      "mktcap": 902.29,
       "net_inflow": 0.03900087
     },
     {
@@ -2645,7 +2645,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 25.98,
+      "mktcap": 25.41,
       "net_inflow": -0.02019312
     },
     {
@@ -2663,7 +2663,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 59.11,
+      "mktcap": 61.72,
       "net_inflow": -0.0247288
     },
     {
@@ -2681,7 +2681,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-17",
-      "mktcap": 26703.71,
+      "mktcap": 26738.7,
       "net_inflow": -2.47521952
     },
     {
@@ -2699,7 +2699,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 61.89,
+      "mktcap": 60.52,
       "net_inflow": 0.00346618
     },
     {
@@ -2717,7 +2717,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 1613.45,
+      "mktcap": 1625.81,
       "net_inflow": -1.09760491
     },
     {
@@ -2753,7 +2753,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 197.86,
+      "mktcap": 197.24,
       "net_inflow": 0.03435725
     },
     {
@@ -2771,7 +2771,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 69.38,
+      "mktcap": 67.52,
       "net_inflow": -0.04939723
     },
     {
@@ -2789,7 +2789,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 41.46,
+      "mktcap": 40.4,
       "net_inflow": 0.02533535
     },
     {
@@ -2807,7 +2807,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 165.32,
+      "mktcap": 163.68,
       "net_inflow": 0.00427686
     },
     {
@@ -2825,7 +2825,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 24.84,
+      "mktcap": 24.18,
       "net_inflow": 0.0060284
     },
     {
@@ -2843,7 +2843,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 29.69,
+      "mktcap": 29.27,
       "net_inflow": -0.01874976
     },
     {
@@ -2861,7 +2861,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-18",
-      "mktcap": 10604.95,
+      "mktcap": 10531.81,
       "net_inflow": 0.13726528
     },
     {
@@ -2879,7 +2879,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 67.08,
+      "mktcap": 73.17,
       "net_inflow": 1.38747864
     },
     {
@@ -2897,7 +2897,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 38.0,
+      "mktcap": 36.25,
       "net_inflow": -0.09257789
     },
     {
@@ -2915,7 +2915,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 81.54,
+      "mktcap": 74.33,
       "net_inflow": 1.15151692
     },
     {
@@ -2933,7 +2933,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 679.12,
+      "mktcap": 666.46,
       "net_inflow": -0.01977743
     },
     {
@@ -2951,7 +2951,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 79.66,
+      "mktcap": 78.12,
       "net_inflow": 0.03611215
     },
     {
@@ -2969,7 +2969,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 12.09,
+      "mktcap": 11.57,
       "net_inflow": -0.01251149
     },
     {
@@ -2987,7 +2987,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 32.23,
+      "mktcap": 31.97,
       "net_inflow": -0.02535247
     },
     {
@@ -3005,7 +3005,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 62.19,
+      "mktcap": 59.09,
       "net_inflow": 0.0954406
     },
     {
@@ -3023,7 +3023,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 116.42,
+      "mktcap": 115.88,
       "net_inflow": -0.1591046
     },
     {
@@ -3041,7 +3041,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 108.89,
+      "mktcap": 103.91,
       "net_inflow": 0.07760824
     },
     {
@@ -3059,7 +3059,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 100.01,
+      "mktcap": 99.0,
       "net_inflow": -0.00667039
     },
     {
@@ -3077,7 +3077,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 18.61,
+      "mktcap": 18.31,
       "net_inflow": 0.01372895
     },
     {
@@ -3095,7 +3095,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 86.95,
+      "mktcap": 85.46,
       "net_inflow": -0.01314418
     },
     {
@@ -3113,7 +3113,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 45.91,
+      "mktcap": 43.12,
       "net_inflow": 0.16463032
     },
     {
@@ -3131,7 +3131,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 40.95,
+      "mktcap": 45.04,
       "net_inflow": 0.70676931
     },
     {
@@ -3149,7 +3149,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 74.31,
+      "mktcap": 72.86,
       "net_inflow": -0.00345419
     },
     {
@@ -3167,7 +3167,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 62.41,
+      "mktcap": 60.67,
       "net_inflow": -0.01108931
     },
     {
@@ -3185,7 +3185,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 380.0,
+      "mktcap": 392.72,
       "net_inflow": -0.32839127
     },
     {
@@ -3203,7 +3203,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 17.48,
+      "mktcap": 16.84,
       "net_inflow": 0.00436111
     },
     {
@@ -3221,7 +3221,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 73.32,
+      "mktcap": 73.38,
       "net_inflow": -0.01063394
     },
     {
@@ -3239,7 +3239,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-21",
-      "mktcap": 2348.12,
+      "mktcap": 2340.35,
       "net_inflow": 0.12647383
     },
     {
@@ -3257,7 +3257,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 31.58,
+      "mktcap": 30.67,
       "net_inflow": 0.01846573
     },
     {
@@ -3275,7 +3275,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 107.85,
+      "mktcap": 105.45,
       "net_inflow": -0.03242327
     },
     {
@@ -3293,7 +3293,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 55.43,
+      "mktcap": 53.14,
       "net_inflow": -0.06950416
     },
     {
@@ -3311,7 +3311,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 35.46,
+      "mktcap": 34.45,
       "net_inflow": -0.02801065
     },
     {
@@ -3329,7 +3329,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 20.63,
+      "mktcap": 19.88,
       "net_inflow": 0.04353055
     },
     {
@@ -3347,7 +3347,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 38.42,
+      "mktcap": 37.52,
       "net_inflow": 0.04842401
     },
     {
@@ -3365,7 +3365,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-18",
-      "mktcap": 392.87,
+      "mktcap": 388.8,
       "net_inflow": 0.11372621
     },
     {
@@ -3383,7 +3383,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 43.55,
+      "mktcap": 42.75,
       "net_inflow": -0.01037818
     },
     {
@@ -3401,7 +3401,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 718.24,
+      "mktcap": 720.96,
       "net_inflow": 0.11499085
     },
     {
@@ -3419,7 +3419,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 82.13,
+      "mktcap": 77.5,
       "net_inflow": -1.18913198
     },
     {
@@ -3437,7 +3437,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 43.44,
+      "mktcap": 42.99,
       "net_inflow": -0.14460085
     },
     {
@@ -3455,7 +3455,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 25.48,
+      "mktcap": 25.38,
       "net_inflow": 0.00016791
     },
     {
@@ -3473,7 +3473,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-18",
-      "mktcap": 228.74,
+      "mktcap": 226.92,
       "net_inflow": -0.38848796
     },
     {
@@ -3491,7 +3491,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 290.16,
+      "mktcap": 289.4,
       "net_inflow": 0.00926916
     },
     {
@@ -3509,7 +3509,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 222.75,
+      "mktcap": 224.59,
       "net_inflow": -0.11008966
     },
     {
@@ -3527,7 +3527,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 664.29,
+      "mktcap": 663.17,
       "net_inflow": -0.03176709
     },
     {
@@ -3545,7 +3545,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 33.77,
+      "mktcap": 32.82,
       "net_inflow": -0.06417728
     },
     {
@@ -3563,7 +3563,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-21",
-      "mktcap": 10053.36,
+      "mktcap": 9913.93,
       "net_inflow": -1.28985536
     },
     {
@@ -3581,7 +3581,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 31.33,
+      "mktcap": 30.62,
       "net_inflow": 0.09424261
     },
     {
@@ -3599,7 +3599,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 28.0,
+      "mktcap": 27.05,
       "net_inflow": -0.00375814
     },
     {
@@ -3617,7 +3617,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 504.03,
+      "mktcap": 488.81,
       "net_inflow": -0.30842351
     },
     {
@@ -3635,7 +3635,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 58.47,
+      "mktcap": 64.32,
       "net_inflow": -0.66494516
     },
     {
@@ -3653,7 +3653,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 31.4,
+      "mktcap": 30.89,
       "net_inflow": -0.01456277
     },
     {
@@ -3671,7 +3671,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 25.88,
+      "mktcap": 25.37,
       "net_inflow": 0.01230589
     },
     {
@@ -3689,7 +3689,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 106.82,
+      "mktcap": 108.64,
       "net_inflow": -0.00203264
     },
     {
@@ -3707,7 +3707,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 25.0,
+      "mktcap": 24.25,
       "net_inflow": 0.01183033
     },
     {
@@ -3725,7 +3725,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 68.35,
+      "mktcap": 67.59,
       "net_inflow": -0.01591032
     },
     {
@@ -3743,7 +3743,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 105.57,
+      "mktcap": 102.05,
       "net_inflow": 0.23721098
     },
     {
@@ -3761,7 +3761,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 196.12,
+      "mktcap": 191.94,
       "net_inflow": 0.02130085
     },
     {
@@ -3779,7 +3779,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 40.08,
+      "mktcap": 39.13,
       "net_inflow": -0.01513338
     },
     {
@@ -3797,7 +3797,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-17",
-      "mktcap": 23024.04,
+      "mktcap": 22584.79,
       "net_inflow": -0.28189755
     },
     {
@@ -3815,7 +3815,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 18.18,
+      "mktcap": 17.81,
       "net_inflow": 0.00490289
     },
     {
@@ -3833,7 +3833,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-10-01",
-      "mktcap": 3447.15,
+      "mktcap": 3423.84,
       "net_inflow": -0.2755625
     },
     {
@@ -3851,7 +3851,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 80.92,
+      "mktcap": 78.33,
       "net_inflow": 0.02765316
     },
     {
@@ -3869,7 +3869,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 77.68,
+      "mktcap": 77.11,
       "net_inflow": 0.01355198
     },
     {
@@ -3887,7 +3887,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 26.2,
+      "mktcap": 25.58,
       "net_inflow": 0.01160007
     },
     {
@@ -3905,7 +3905,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 208.87,
+      "mktcap": 208.1,
       "net_inflow": -0.00906053
     },
     {
@@ -3923,7 +3923,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 32.72,
+      "mktcap": 32.07,
       "net_inflow": -0.0154351
     },
     {
@@ -3941,7 +3941,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 184.7,
+      "mktcap": 181.81,
       "net_inflow": 0.08717789
     },
     {
@@ -3959,7 +3959,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 52.98,
+      "mktcap": 50.61,
       "net_inflow": 0.03464417
     },
     {
@@ -3977,7 +3977,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 80.17,
+      "mktcap": 76.84,
       "net_inflow": -0.14280949
     },
     {
@@ -3995,7 +3995,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 53.71,
+      "mktcap": 52.69,
       "net_inflow": -0.00813931
     },
     {
@@ -4013,7 +4013,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 49.27,
+      "mktcap": 48.1,
       "net_inflow": 0.02577163
     },
     {
@@ -4031,7 +4031,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 204.03,
+      "mktcap": 200.61,
       "net_inflow": -0.01852499
     },
     {
@@ -4049,7 +4049,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 98.09,
+      "mktcap": 94.59,
       "net_inflow": -0.00198294
     },
     {
@@ -4067,7 +4067,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 36.29,
+      "mktcap": 34.5,
       "net_inflow": -0.14192468
     },
     {
@@ -4085,7 +4085,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 125.68,
+      "mktcap": 124.36,
       "net_inflow": -0.05289241
     },
     {
@@ -4103,7 +4103,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 59.8,
+      "mktcap": 58.42,
       "net_inflow": 0.00063345
     },
     {
@@ -4121,7 +4121,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 31.35,
+      "mktcap": 30.45,
       "net_inflow": 7.688e-05
     },
     {
@@ -4139,7 +4139,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 87.99,
+      "mktcap": 87.9,
       "net_inflow": 0.17680769
     },
     {
@@ -4157,7 +4157,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 587.38,
+      "mktcap": 574.5,
       "net_inflow": -0.02281414
     },
     {
@@ -4175,7 +4175,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 64.94,
+      "mktcap": 62.41,
       "net_inflow": -0.04224243
     },
     {
@@ -4193,7 +4193,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 24.76,
+      "mktcap": 24.11,
       "net_inflow": -0.04753639
     },
     {
@@ -4211,7 +4211,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 282.34,
+      "mktcap": 278.41,
       "net_inflow": 0.1088369
     },
     {
@@ -4229,7 +4229,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 35.9,
+      "mktcap": 35.47,
       "net_inflow": -0.00112851
     },
     {
@@ -4247,7 +4247,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 31.82,
+      "mktcap": 31.45,
       "net_inflow": 0.0203107
     },
     {
@@ -4265,7 +4265,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 56.35,
+      "mktcap": 55.63,
       "net_inflow": 0.02801911
     },
     {
@@ -4283,7 +4283,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 38.41,
+      "mktcap": 37.6,
       "net_inflow": 0.01419117
     },
     {
@@ -4301,7 +4301,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 48.72,
+      "mktcap": 47.16,
       "net_inflow": -0.04012458
     },
     {
@@ -4319,7 +4319,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 44.26,
+      "mktcap": 43.1,
       "net_inflow": 0.06442871
     },
     {
@@ -4337,7 +4337,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 45.03,
+      "mktcap": 44.78,
       "net_inflow": 0.02864131
     },
     {
@@ -4355,7 +4355,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 38.3,
+      "mktcap": 37.16,
       "net_inflow": -0.01337453
     },
     {
@@ -4373,7 +4373,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 30.8,
+      "mktcap": 30.45,
       "net_inflow": 0.00633709
     },
     {
@@ -4391,7 +4391,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 33.57,
+      "mktcap": 32.61,
       "net_inflow": -0.07280246
     },
     {
@@ -4409,7 +4409,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 276.11,
+      "mktcap": 277.31,
       "net_inflow": -0.05004897
     },
     {
@@ -4427,7 +4427,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 144.43,
+      "mktcap": 141.71,
       "net_inflow": -0.05668229
     },
     {
@@ -4445,7 +4445,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 53.62,
+      "mktcap": 51.96,
       "net_inflow": -0.0377365
     },
     {
@@ -4463,7 +4463,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 153.41,
+      "mktcap": 150.51,
       "net_inflow": -0.37177532
     },
     {
@@ -4481,7 +4481,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 185.61,
+      "mktcap": 185.44,
       "net_inflow": -0.03485264
     },
     {
@@ -4499,7 +4499,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 28.2,
+      "mktcap": 27.49,
       "net_inflow": -0.0172995
     },
     {
@@ -4517,7 +4517,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 87.96,
+      "mktcap": 85.87,
       "net_inflow": 0.1205706
     },
     {
@@ -4535,7 +4535,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 110.69,
+      "mktcap": 108.74,
       "net_inflow": -0.08290016
     },
     {
@@ -4553,7 +4553,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 86.62,
+      "mktcap": 85.46,
       "net_inflow": 0.01383266
     },
     {
@@ -4571,7 +4571,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 89.85,
+      "mktcap": 85.16,
       "net_inflow": 0.06976939
     },
     {
@@ -4589,7 +4589,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 75.15,
+      "mktcap": 75.86,
       "net_inflow": -0.11704861
     },
     {
@@ -4607,7 +4607,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 25.99,
+      "mktcap": 25.23,
       "net_inflow": 0.01080256
     },
     {
@@ -4625,7 +4625,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 52.73,
+      "mktcap": 51.0,
       "net_inflow": -0.09763024
     },
     {
@@ -4643,7 +4643,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 41.71,
+      "mktcap": 40.46,
       "net_inflow": -0.05839145
     },
     {
@@ -4661,7 +4661,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-18",
-      "mktcap": 7585.15,
+      "mktcap": 7558.23,
       "net_inflow": 0.21327792
     },
     {
@@ -4679,7 +4679,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 341.19,
+      "mktcap": 352.66,
       "net_inflow": -0.05594396
     },
     {
@@ -4697,7 +4697,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-21",
-      "mktcap": 2154.34,
+      "mktcap": 2195.54,
       "net_inflow": 0.09581509
     },
     {
@@ -4715,7 +4715,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 400.16,
+      "mktcap": 392.6,
       "net_inflow": 0.33592641
     },
     {
@@ -4732,7 +4732,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-18",
-      "mktcap": 102.01,
+      "mktcap": 101.15,
       "net_inflow": 0.10446846,
       "day_chg": null
     },
@@ -4751,7 +4751,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 288.04,
+      "mktcap": 289.77,
       "net_inflow": 4.85733312
     },
     {
@@ -4769,7 +4769,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 73.38,
+      "mktcap": 72.46,
       "net_inflow": -0.02925344
     },
     {
@@ -4787,7 +4787,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 389.62,
+      "mktcap": 396.94,
       "net_inflow": -7.4292296
     },
     {
@@ -4805,7 +4805,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 188.97,
+      "mktcap": 187.46,
       "net_inflow": -0.05119206
     },
     {
@@ -4823,7 +4823,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 73.61,
+      "mktcap": 71.72,
       "net_inflow": -0.02341825
     },
     {
@@ -4841,7 +4841,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 102.77,
+      "mktcap": 99.03,
       "net_inflow": 0.01110872
     },
     {
@@ -4859,7 +4859,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 26.6,
+      "mktcap": 24.39,
       "net_inflow": 0.08676922
     },
     {
@@ -4877,7 +4877,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 67.93,
+      "mktcap": 66.4,
       "net_inflow": -0.00758034
     },
     {
@@ -4895,7 +4895,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 53.47,
+      "mktcap": 52.16,
       "net_inflow": -0.03404858
     },
     {
@@ -4913,7 +4913,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 35.23,
+      "mktcap": 34.0,
       "net_inflow": -0.0888698
     },
     {
@@ -4931,7 +4931,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 46.03,
+      "mktcap": 44.29,
       "net_inflow": 0.02456815
     },
     {
@@ -4949,7 +4949,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 118.59,
+      "mktcap": 115.57,
       "net_inflow": -0.06239548
     },
     {
@@ -4967,7 +4967,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 109.84,
+      "mktcap": 106.35,
       "net_inflow": -0.07409083
     },
     {
@@ -4985,7 +4985,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-20",
-      "mktcap": 222.39,
+      "mktcap": 222.63,
       "net_inflow": -0.15373673
     },
     {
@@ -5003,7 +5003,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-21",
-      "mktcap": 421.25,
+      "mktcap": 417.21,
       "net_inflow": -0.05789286
     },
     {
@@ -5021,7 +5021,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-21",
-      "mktcap": 247.43,
+      "mktcap": 245.76,
       "net_inflow": 0.11302697
     },
     {
@@ -5039,7 +5039,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-21",
-      "mktcap": 37.49,
+      "mktcap": 37.28,
       "net_inflow": 0.00847566
     },
     {
@@ -5057,7 +5057,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-21",
-      "mktcap": 122.51,
+      "mktcap": 121.47,
       "net_inflow": 0.04455758
     },
     {
@@ -5075,7 +5075,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-21",
-      "mktcap": 101.39,
+      "mktcap": 99.78,
       "net_inflow": -0.00545481
     },
     {
@@ -5093,7 +5093,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-21",
-      "mktcap": 70.78,
+      "mktcap": 70.45,
       "net_inflow": -0.03847969
     },
     {
@@ -5111,7 +5111,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-08-21",
-      "mktcap": 926.73,
+      "mktcap": 922.78,
       "net_inflow": 0.02717942
     },
     {
@@ -5129,7 +5129,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-21",
-      "mktcap": 449.69,
+      "mktcap": 442.55,
       "net_inflow": -0.07583075
     },
     {
@@ -5147,7 +5147,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-21",
-      "mktcap": 204.77,
+      "mktcap": 210.08,
       "net_inflow": 0.06158277
     },
     {
@@ -5165,7 +5165,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 33.32,
+      "mktcap": 32.55,
       "net_inflow": 0.04478862
     },
     {
@@ -5183,7 +5183,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 7.23,
+      "mktcap": 6.5,
       "net_inflow": -0.15713635
     },
     {
@@ -5201,7 +5201,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 145.74,
+      "mktcap": 145.1,
       "net_inflow": -0.01182382
     },
     {
@@ -5219,7 +5219,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 19.41,
+      "mktcap": 18.95,
       "net_inflow": -0.01367885
     },
     {
@@ -5237,7 +5237,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 54.49,
+      "mktcap": 53.43,
       "net_inflow": -0.0052257
     },
     {
@@ -5255,7 +5255,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 258.17,
+      "mktcap": 255.65,
       "net_inflow": -0.01134361
     },
     {
@@ -5273,7 +5273,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 14.97,
+      "mktcap": 14.49,
       "net_inflow": -0.00283282
     },
     {
@@ -5291,7 +5291,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 35.21,
+      "mktcap": 34.51,
       "net_inflow": -0.00066568
     },
     {
@@ -5309,7 +5309,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 94.46,
+      "mktcap": 92.05,
       "net_inflow": -0.15670041
     },
     {
@@ -5327,7 +5327,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 36.88,
+      "mktcap": 36.39,
       "net_inflow": -0.0228618
     },
     {
@@ -5345,7 +5345,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 302.81,
+      "mktcap": 306.37,
       "net_inflow": 0.20609355
     },
     {
@@ -5363,7 +5363,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 49.22,
+      "mktcap": 47.76,
       "net_inflow": 0.02271411
     },
     {
@@ -5381,7 +5381,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 729.14,
+      "mktcap": 744.21,
       "net_inflow": -0.56073648
     },
     {
@@ -5399,7 +5399,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 47.74,
+      "mktcap": 46.52,
       "net_inflow": 0.05208966
     },
     {
@@ -5417,7 +5417,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 29.83,
+      "mktcap": 29.13,
       "net_inflow": 0.06633028
     },
     {
@@ -5435,7 +5435,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-21",
-      "mktcap": 788.12,
+      "mktcap": 772.42,
       "net_inflow": 1.06042198
     },
     {
@@ -5453,7 +5453,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 112.79,
+      "mktcap": 111.73,
       "net_inflow": -0.03116334
     },
     {
@@ -5471,7 +5471,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 139.49,
+      "mktcap": 136.84,
       "net_inflow": -0.04965823
     },
     {
@@ -5489,7 +5489,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 108.18,
+      "mktcap": 106.14,
       "net_inflow": -0.07673686
     },
     {
@@ -5507,7 +5507,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 333.55,
+      "mktcap": 330.59,
       "net_inflow": -0.05773978
     },
     {
@@ -5525,7 +5525,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 53.5,
+      "mktcap": 52.01,
       "net_inflow": 0.00439968
     },
     {
@@ -5543,7 +5543,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-18",
-      "mktcap": 6989.37,
+      "mktcap": 6929.01,
       "net_inflow": -0.93657237
     },
     {
@@ -5561,7 +5561,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 25.62,
+      "mktcap": 25.49,
       "net_inflow": -0.01977332
     },
     {
@@ -5579,7 +5579,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 25.99,
+      "mktcap": 25.42,
       "net_inflow": 0.01189804
     },
     {
@@ -5597,7 +5597,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 49.19,
+      "mktcap": 48.17,
       "net_inflow": -0.00167294
     },
     {
@@ -5615,7 +5615,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 43.05,
+      "mktcap": 41.96,
       "net_inflow": -0.00115274
     },
     {
@@ -5633,7 +5633,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 307.34,
+      "mktcap": 307.21,
       "net_inflow": -0.30631876
     },
     {
@@ -5651,7 +5651,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 129.4,
+      "mktcap": 128.38,
       "net_inflow": 0.08734896
     },
     {
@@ -5669,7 +5669,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 171.46,
+      "mktcap": 167.71,
       "net_inflow": -0.01693802
     },
     {
@@ -5687,7 +5687,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 66.41,
+      "mktcap": 64.9,
       "net_inflow": -0.02650474
     },
     {
@@ -5705,7 +5705,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 75.63,
+      "mktcap": 73.84,
       "net_inflow": -0.03033702
     },
     {
@@ -5723,7 +5723,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 30.86,
+      "mktcap": 29.98,
       "net_inflow": -0.07718105
     },
     {
@@ -5741,7 +5741,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 40.46,
+      "mktcap": 40.76,
       "net_inflow": -0.00672264
     },
     {
@@ -5759,7 +5759,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 60.67,
+      "mktcap": 58.78,
       "net_inflow": -0.24018544
     },
     {
@@ -5777,7 +5777,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 57.92,
+      "mktcap": 57.57,
       "net_inflow": -0.14497134
     },
     {
@@ -5795,7 +5795,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 51.58,
+      "mktcap": 50.17,
       "net_inflow": -0.03913692
     },
     {
@@ -5813,7 +5813,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 98.53,
+      "mktcap": 96.85,
       "net_inflow": -0.0342832
     },
     {
@@ -5831,7 +5831,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 73.64,
+      "mktcap": 71.85,
       "net_inflow": -0.05677467
     },
     {
@@ -5849,7 +5849,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 200.02,
+      "mktcap": 195.84,
       "net_inflow": -0.30159792
     },
     {
@@ -5867,7 +5867,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 37.86,
+      "mktcap": 36.97,
       "net_inflow": 0.06429246
     },
     {
@@ -5885,7 +5885,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 15.7,
+      "mktcap": 15.12,
       "net_inflow": 0.00984199
     },
     {
@@ -5903,7 +5903,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 142.33,
+      "mktcap": 139.4,
       "net_inflow": 0.10545731
     },
     {
@@ -5921,7 +5921,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 265.27,
+      "mktcap": 258.32,
       "net_inflow": 0.02877988
     },
     {
@@ -5939,7 +5939,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 147.76,
+      "mktcap": 145.32,
       "net_inflow": 0.00923028
     },
     {
@@ -5957,7 +5957,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 17.86,
+      "mktcap": 17.35,
       "net_inflow": -0.01335267
     },
     {
@@ -5975,7 +5975,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 133.94,
+      "mktcap": 131.97,
       "net_inflow": -0.01082692
     },
     {
@@ -5993,7 +5993,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 808.62,
+      "mktcap": 804.08,
       "net_inflow": 0.01942013
     },
     {
@@ -6011,7 +6011,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 23.52,
+      "mktcap": 22.81,
       "net_inflow": 0.10163779
     },
     {
@@ -6029,7 +6029,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 232.74,
+      "mktcap": 233.28,
       "net_inflow": -0.06724219
     },
     {
@@ -6047,7 +6047,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 165.33,
+      "mktcap": 162.67,
       "net_inflow": 0.04334339
     },
     {
@@ -6065,7 +6065,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 253.92,
+      "mktcap": 261.39,
       "net_inflow": -0.08189374
     },
     {
@@ -6083,7 +6083,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 415.48,
+      "mktcap": 457.1,
       "net_inflow": -0.42084463
     },
     {
@@ -6101,7 +6101,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 36.0,
+      "mktcap": 35.38,
       "net_inflow": -0.02000153
     },
     {
@@ -6119,7 +6119,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-10-05",
-      "mktcap": 4137.34,
+      "mktcap": 4075.97,
       "net_inflow": -0.90106216
     },
     {
@@ -6137,7 +6137,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 78.74,
+      "mktcap": 78.36,
       "net_inflow": 0.0547533
     },
     {
@@ -6155,7 +6155,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 55.43,
+      "mktcap": 51.47,
       "net_inflow": -0.0809707
     },
     {
@@ -6173,7 +6173,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 62.45,
+      "mktcap": 60.7,
       "net_inflow": 0.0030696
     },
     {
@@ -6191,7 +6191,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 100.03,
+      "mktcap": 96.37,
       "net_inflow": 0.79989101
     },
     {
@@ -6209,7 +6209,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 19.08,
+      "mktcap": 18.51,
       "net_inflow": 0.0049029
     },
     {
@@ -6227,7 +6227,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 76.55,
+      "mktcap": 74.29,
       "net_inflow": -0.02661913
     },
     {
@@ -6245,7 +6245,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-18",
-      "mktcap": 1322.17,
+      "mktcap": 1313.46,
       "net_inflow": 0.24955257
     },
     {
@@ -6263,7 +6263,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 29.5,
+      "mktcap": 28.87,
       "net_inflow": -0.22624017
     },
     {
@@ -6281,7 +6281,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 89.09,
+      "mktcap": 89.3,
       "net_inflow": 0.83188003
     },
     {
@@ -6299,7 +6299,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 27.06,
+      "mktcap": 26.54,
       "net_inflow": 0.00843214
     },
     {
@@ -6317,7 +6317,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 91.6,
+      "mktcap": 91.35,
       "net_inflow": 0.01992512
     },
     {
@@ -6335,7 +6335,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 44.08,
+      "mktcap": 43.36,
       "net_inflow": -0.04646424
     },
     {
@@ -6353,7 +6353,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 88.93,
+      "mktcap": 86.55,
       "net_inflow": -0.16217316
     },
     {
@@ -6371,7 +6371,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-21",
-      "mktcap": 6892.52,
+      "mktcap": 7023.0,
       "net_inflow": -2.24793472
     },
     {
@@ -6389,7 +6389,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 34.56,
+      "mktcap": 33.99,
       "net_inflow": -0.04375526
     },
     {
@@ -6407,7 +6407,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 103.58,
+      "mktcap": 103.49,
       "net_inflow": -0.00647397
     },
     {
@@ -6425,7 +6425,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 58.51,
+      "mktcap": 57.71,
       "net_inflow": 0.00858734
     },
     {
@@ -6443,7 +6443,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 42.24,
+      "mktcap": 41.59,
       "net_inflow": -0.00948928
     },
     {
@@ -6461,7 +6461,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 80.51,
+      "mktcap": 78.83,
       "net_inflow": 0.01424756
     },
     {
@@ -6479,7 +6479,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 292.84,
+      "mktcap": 296.09,
       "net_inflow": 0.12888035
     },
     {
@@ -6497,7 +6497,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 50.02,
+      "mktcap": 48.55,
       "net_inflow": -0.01132767
     },
     {
@@ -6515,7 +6515,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 44.42,
+      "mktcap": 42.74,
       "net_inflow": 0.04923941
     },
     {
@@ -6533,7 +6533,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 65.79,
+      "mktcap": 62.44,
       "net_inflow": 0.42738007
     },
     {
@@ -6551,7 +6551,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 64.04,
+      "mktcap": 62.81,
       "net_inflow": -0.20542731
     },
     {
@@ -6569,7 +6569,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 171.9,
+      "mktcap": 166.1,
       "net_inflow": 0.00471162
     },
     {
@@ -6587,7 +6587,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 51.93,
+      "mktcap": 50.66,
       "net_inflow": 0.02325595
     },
     {
@@ -6605,7 +6605,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 12.18,
+      "mktcap": 11.83,
       "net_inflow": -0.04085005
     },
     {
@@ -6623,7 +6623,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 27.3,
+      "mktcap": 26.68,
       "net_inflow": 0.00228193
     },
     {
@@ -6641,7 +6641,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 117.07,
+      "mktcap": 113.33,
       "net_inflow": 0.07511213
     },
     {
@@ -6659,7 +6659,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 127.44,
+      "mktcap": 126.44,
       "net_inflow": -0.02279398
     },
     {
@@ -6677,7 +6677,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 863.02,
+      "mktcap": 846.94,
       "net_inflow": -1.3268532
     },
     {
@@ -6695,7 +6695,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 52.15,
+      "mktcap": 51.22,
       "net_inflow": -0.04553635
     },
     {
@@ -6713,7 +6713,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 188.51,
+      "mktcap": 188.25,
       "net_inflow": -0.01655242
     },
     {
@@ -6731,7 +6731,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 37.11,
+      "mktcap": 36.22,
       "net_inflow": -0.00667109
     },
     {
@@ -6749,7 +6749,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 89.03,
+      "mktcap": 88.49,
       "net_inflow": -0.0280801
     },
     {
@@ -6767,7 +6767,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 54.6,
+      "mktcap": 52.51,
       "net_inflow": -0.01569454
     },
     {
@@ -6785,7 +6785,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 47.54,
+      "mktcap": 47.17,
       "net_inflow": -0.00026055
     },
     {
@@ -6803,7 +6803,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 494.05,
+      "mktcap": 488.46,
       "net_inflow": 0.13497739
     },
     {
@@ -6821,7 +6821,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 56.85,
+      "mktcap": 55.43,
       "net_inflow": 0.07448428
     },
     {
@@ -6839,7 +6839,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 56.6,
+      "mktcap": 56.0,
       "net_inflow": -0.02611663
     },
     {
@@ -6857,7 +6857,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-21",
-      "mktcap": 124.32,
+      "mktcap": 123.71,
       "net_inflow": 0.05946787
     },
     {
@@ -6875,7 +6875,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 139.76,
+      "mktcap": 137.95,
       "net_inflow": 0.07085073
     },
     {
@@ -6893,7 +6893,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 92.25,
+      "mktcap": 90.88,
       "net_inflow": 0.00139309
     },
     {
@@ -6911,7 +6911,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 232.37,
+      "mktcap": 229.35,
       "net_inflow": -0.03315648
     },
     {
@@ -6929,7 +6929,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 104.74,
+      "mktcap": 102.82,
       "net_inflow": -0.05077582
     },
     {
@@ -6947,7 +6947,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 38.2,
+      "mktcap": 37.54,
       "net_inflow": -0.01668663
     },
     {
@@ -6965,7 +6965,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 44.81,
+      "mktcap": 43.37,
       "net_inflow": -0.03622867
     },
     {
@@ -6983,7 +6983,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 149.33,
+      "mktcap": 148.0,
       "net_inflow": -0.01215186
     },
     {
@@ -7001,7 +7001,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 834.47,
+      "mktcap": 813.99,
       "net_inflow": -2.96822466
     },
     {
@@ -7019,7 +7019,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 57.2,
+      "mktcap": 55.87,
       "net_inflow": -0.07662251
     },
     {
@@ -7037,7 +7037,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-21",
-      "mktcap": 74.27,
+      "mktcap": 73.09,
       "net_inflow": 0.08284191
     },
     {
@@ -7055,7 +7055,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 56.41,
+      "mktcap": 55.28,
       "net_inflow": 0.00505422
     },
     {
@@ -7073,7 +7073,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 200.9,
+      "mktcap": 187.37,
       "net_inflow": -0.57434137
     },
     {
@@ -7091,7 +7091,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 60.5,
+      "mktcap": 59.63,
       "net_inflow": 0.01295444
     },
     {
@@ -7109,7 +7109,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 160.24,
+      "mktcap": 155.77,
       "net_inflow": -0.01094531
     },
     {
@@ -7127,7 +7127,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 23.56,
+      "mktcap": 22.58,
       "net_inflow": 0.00892502
     },
     {
@@ -7145,7 +7145,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 152.95,
+      "mktcap": 149.34,
       "net_inflow": 0.17581278
     },
     {
@@ -7163,7 +7163,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 85.86,
+      "mktcap": 84.05,
       "net_inflow": -0.10509405
     },
     {
@@ -7181,7 +7181,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 591.11,
+      "mktcap": 585.92,
       "net_inflow": -0.17480331
     },
     {
@@ -7199,7 +7199,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 19.41,
+      "mktcap": 19.23,
       "net_inflow": 0.0268857
     },
     {
@@ -7217,7 +7217,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 15.27,
+      "mktcap": 14.91,
       "net_inflow": -0.07322771
     },
     {
@@ -7235,7 +7235,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 105.56,
+      "mktcap": 115.4,
       "net_inflow": 1.29710465
     },
     {
@@ -7253,7 +7253,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-08-19",
-      "mktcap": 3876.38,
+      "mktcap": 3724.55,
       "net_inflow": 2.47155824
     },
     {
@@ -7271,7 +7271,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 21.4,
+      "mktcap": 20.82,
       "net_inflow": -0.00491618
     },
     {
@@ -7289,7 +7289,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 45.09,
+      "mktcap": 43.53,
       "net_inflow": -0.0240158
     },
     {
@@ -7307,7 +7307,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 29.99,
+      "mktcap": 31.22,
       "net_inflow": -0.05206972
     },
     {
@@ -7325,7 +7325,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 39.97,
+      "mktcap": 38.91,
       "net_inflow": -0.00369619
     },
     {
@@ -7343,7 +7343,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 72.44,
+      "mktcap": 73.63,
       "net_inflow": 0.08569783
     },
     {
@@ -7361,7 +7361,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 15.47,
+      "mktcap": 15.06,
       "net_inflow": 0.00222544
     },
     {
@@ -7379,7 +7379,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 95.48,
+      "mktcap": 94.4,
       "net_inflow": 0.03983633
     },
     {
@@ -7397,7 +7397,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 581.63,
+      "mktcap": 569.9,
       "net_inflow": -4.97781904
     },
     {
@@ -7415,7 +7415,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 2157.48,
+      "mktcap": 2163.07,
       "net_inflow": -0.02984768
     },
     {
@@ -7433,7 +7433,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 470.41,
+      "mktcap": 466.41,
       "net_inflow": -0.0674284
     },
     {
@@ -7451,7 +7451,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 142.1,
+      "mktcap": 141.73,
       "net_inflow": 0.20121321
     },
     {
@@ -7487,7 +7487,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 72.49,
+      "mktcap": 71.11,
       "net_inflow": -0.03173186
     },
     {
@@ -7505,7 +7505,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 68.03,
+      "mktcap": 66.21,
       "net_inflow": 0.04704659
     },
     {
@@ -7523,7 +7523,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 15.68,
+      "mktcap": 15.25,
       "net_inflow": -0.01230594
     },
     {
@@ -7541,7 +7541,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 48.05,
+      "mktcap": 47.46,
       "net_inflow": 0.0035624
     },
     {
@@ -7559,7 +7559,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 100.18,
+      "mktcap": 97.6,
       "net_inflow": 0.38972671
     },
     {
@@ -7577,7 +7577,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 57.45,
+      "mktcap": 53.78,
       "net_inflow": 0.12583153
     },
     {
@@ -7595,7 +7595,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 162.83,
+      "mktcap": 160.1,
       "net_inflow": 0.07093138
     },
     {
@@ -7613,7 +7613,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 17.35,
+      "mktcap": 16.84,
       "net_inflow": 0.01193362
     },
     {
@@ -7631,7 +7631,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 75.51,
+      "mktcap": 81.49,
       "net_inflow": 0.5470182
     },
     {
@@ -7649,7 +7649,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 56.18,
+      "mktcap": 54.83,
       "net_inflow": -0.10747474
     },
     {
@@ -7667,7 +7667,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 473.85,
+      "mktcap": 473.22,
       "net_inflow": -0.21913993
     },
     {
@@ -7685,7 +7685,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 62.48,
+      "mktcap": 62.14,
       "net_inflow": 0.04188568
     },
     {
@@ -7703,7 +7703,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 66.04,
+      "mktcap": 65.16,
       "net_inflow": 0.16350144
     },
     {
@@ -7721,7 +7721,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 64.95,
+      "mktcap": 63.7,
       "net_inflow": -0.0012006
     },
     {
@@ -7739,7 +7739,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 49.38,
+      "mktcap": 48.17,
       "net_inflow": 0.00073697
     },
     {
@@ -7757,7 +7757,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 33.25,
+      "mktcap": 31.86,
       "net_inflow": 0.11929138
     },
     {
@@ -7775,7 +7775,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 107.06,
+      "mktcap": 105.6,
       "net_inflow": 0.033186
     },
     {
@@ -7793,7 +7793,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 28.2,
+      "mktcap": 27.23,
       "net_inflow": -0.00580635
     },
     {
@@ -7811,7 +7811,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 73.1,
+      "mktcap": 68.23,
       "net_inflow": -0.34129167
     },
     {
@@ -7829,7 +7829,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 68.41,
+      "mktcap": 66.09,
       "net_inflow": -0.02725711
     },
     {
@@ -7847,7 +7847,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 62.16,
+      "mktcap": 60.53,
       "net_inflow": 0.03657265
     },
     {
@@ -7865,7 +7865,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 138.82,
+      "mktcap": 137.78,
       "net_inflow": -0.22891476
     },
     {
@@ -7883,7 +7883,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 38.98,
+      "mktcap": 37.96,
       "net_inflow": -0.05993675
     },
     {
@@ -7901,7 +7901,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 180.61,
+      "mktcap": 176.99,
       "net_inflow": 0.25740674
     },
     {
@@ -7919,7 +7919,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 117.33,
+      "mktcap": 116.76,
       "net_inflow": -0.03133385
     },
     {
@@ -7937,7 +7937,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 61.99,
+      "mktcap": 59.77,
       "net_inflow": -0.0693878
     },
     {
@@ -7955,7 +7955,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-01",
-      "mktcap": 106.96,
+      "mktcap": 106.71,
       "net_inflow": -0.05734528
     },
     {
@@ -7973,7 +7973,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 36.45,
+      "mktcap": 35.52,
       "net_inflow": -0.01053693
     },
     {
@@ -7991,7 +7991,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 196.12,
+      "mktcap": 192.07,
       "net_inflow": 0.03384982
     },
     {
@@ -8009,7 +8009,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-18",
-      "mktcap": 50.12,
+      "mktcap": 49.13,
       "net_inflow": -0.01857797
     },
     {
@@ -8027,7 +8027,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 49.38,
+      "mktcap": 47.67,
       "net_inflow": -0.06478484
     },
     {
@@ -8045,7 +8045,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 57.32,
+      "mktcap": 56.5,
       "net_inflow": 0.00877177
     },
     {
@@ -8063,7 +8063,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 34.83,
+      "mktcap": 34.51,
       "net_inflow": -0.13191442
     },
     {
@@ -8081,7 +8081,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 120.79,
+      "mktcap": 118.36,
       "net_inflow": -0.0840248
     },
     {
@@ -8099,7 +8099,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 18.03,
+      "mktcap": 18.06,
       "net_inflow": -0.0051104
     },
     {
@@ -8117,7 +8117,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 398.76,
+      "mktcap": 395.6,
       "net_inflow": 0.0453615
     },
     {
@@ -8135,7 +8135,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 42.48,
+      "mktcap": 41.92,
       "net_inflow": 0.00641273
     },
     {
@@ -8153,7 +8153,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 166.19,
+      "mktcap": 166.3,
       "net_inflow": 0.01225742
     },
     {
@@ -8171,7 +8171,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 26.42,
+      "mktcap": 25.96,
       "net_inflow": 0.01125687
     },
     {
@@ -8189,7 +8189,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 43.82,
+      "mktcap": 42.85,
       "net_inflow": 0.01178434
     },
     {
@@ -8207,7 +8207,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 248.03,
+      "mktcap": 244.1,
       "net_inflow": -0.00140467
     },
     {
@@ -8225,7 +8225,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 21.31,
+      "mktcap": 21.15,
       "net_inflow": -0.01117745
     },
     {
@@ -8243,7 +8243,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 101.85,
+      "mktcap": 98.52,
       "net_inflow": -0.03118275
     },
     {
@@ -8261,7 +8261,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-01",
-      "mktcap": 168.1,
+      "mktcap": 165.77,
       "net_inflow": -0.00826969
     },
     {
@@ -8279,7 +8279,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 53.21,
+      "mktcap": 51.98,
       "net_inflow": -0.0860251
     },
     {
@@ -8297,7 +8297,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 113.59,
+      "mktcap": 111.11,
       "net_inflow": 0.07897477
     },
     {
@@ -8333,7 +8333,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-10-05",
-      "mktcap": 2874.33,
+      "mktcap": 2878.6,
       "net_inflow": 1.41834822
     },
     {
@@ -8351,7 +8351,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 12.87,
+      "mktcap": 12.45,
       "net_inflow": 0.00849588
     },
     {
@@ -8369,7 +8369,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 52.13,
+      "mktcap": 51.97,
       "net_inflow": 0.02847428
     },
     {
@@ -8387,7 +8387,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 19.71,
+      "mktcap": 19.17,
       "net_inflow": -0.00096607
     },
     {
@@ -8405,7 +8405,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 73.48,
+      "mktcap": 72.16,
       "net_inflow": -0.00437533
     },
     {
@@ -8423,7 +8423,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 205.76,
+      "mktcap": 204.11,
       "net_inflow": 0.02774962
     },
     {
@@ -8441,7 +8441,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 79.4,
+      "mktcap": 78.0,
       "net_inflow": 0.14671579
     },
     {
@@ -8459,7 +8459,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 54.88,
+      "mktcap": 53.67,
       "net_inflow": 0.02904052
     },
     {
@@ -8477,7 +8477,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 159.09,
+      "mktcap": 158.46,
       "net_inflow": -0.0118311
     },
     {
@@ -8495,7 +8495,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 108.83,
+      "mktcap": 108.43,
       "net_inflow": -0.01020832
     },
     {
@@ -8513,7 +8513,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 37.02,
+      "mktcap": 35.99,
       "net_inflow": -0.0326857
     },
     {
@@ -8531,7 +8531,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 200.18,
+      "mktcap": 197.66,
       "net_inflow": 0.35921259
     },
     {
@@ -8549,7 +8549,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 423.04,
+      "mktcap": 431.7,
       "net_inflow": -0.11705366
     },
     {
@@ -8567,7 +8567,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 244.83,
+      "mktcap": 238.69,
       "net_inflow": 0.06289212
     },
     {
@@ -8585,7 +8585,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 960.38,
+      "mktcap": 946.39,
       "net_inflow": 0.32879674
     },
     {
@@ -8603,7 +8603,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 247.0,
+      "mktcap": 235.64,
       "net_inflow": 3.84600248
     },
     {
@@ -8621,7 +8621,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 31.82,
+      "mktcap": 31.51,
       "net_inflow": -0.01342322
     },
     {
@@ -8639,7 +8639,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 29.87,
+      "mktcap": 29.38,
       "net_inflow": 0.01321987
     },
     {
@@ -8657,7 +8657,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-01",
-      "mktcap": 53.3,
+      "mktcap": 52.88,
       "net_inflow": -0.02291938
     },
     {
@@ -8675,7 +8675,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 32.1,
+      "mktcap": 31.34,
       "net_inflow": 0.01179744
     },
     {
@@ -8693,7 +8693,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 57.62,
+      "mktcap": 58.84,
       "net_inflow": -0.12157165
     },
     {
@@ -8711,7 +8711,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 36.86,
+      "mktcap": 35.48,
       "net_inflow": -0.05473476
     },
     {
@@ -8729,7 +8729,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 815.7,
+      "mktcap": 810.21,
       "net_inflow": -0.30070692
     },
     {
@@ -8747,7 +8747,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 467.63,
+      "mktcap": 454.49,
       "net_inflow": 0.08066088
     },
     {
@@ -8765,7 +8765,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 164.28,
+      "mktcap": 164.98,
       "net_inflow": 0.00252052
     },
     {
@@ -8783,7 +8783,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 65.01,
+      "mktcap": 63.39,
       "net_inflow": 0.13143223
     },
     {
@@ -8801,7 +8801,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 67.93,
+      "mktcap": 66.34,
       "net_inflow": -0.00713301
     },
     {
@@ -8819,7 +8819,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 88.78,
+      "mktcap": 87.42,
       "net_inflow": 0.05438379
     },
     {
@@ -8855,7 +8855,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 48.05,
+      "mktcap": 48.32,
       "net_inflow": 0.08820952
     },
     {
@@ -8873,7 +8873,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 393.19,
+      "mktcap": 385.88,
       "net_inflow": 0.05981324
     },
     {
@@ -8891,7 +8891,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-01",
-      "mktcap": 1896.61,
+      "mktcap": 1888.34,
       "net_inflow": 0.17438045
     },
     {
@@ -8909,7 +8909,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 48.17,
+      "mktcap": 45.98,
       "net_inflow": -0.07843146
     },
     {
@@ -8927,7 +8927,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 20.48,
+      "mktcap": 21.99,
       "net_inflow": 0.01926426
     },
     {
@@ -8945,7 +8945,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 40.92,
+      "mktcap": 39.92,
       "net_inflow": -0.03450881
     },
     {
@@ -8963,7 +8963,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 71.31,
+      "mktcap": 69.68,
       "net_inflow": 0.0616456
     },
     {
@@ -8981,7 +8981,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 67.54,
+      "mktcap": 66.16,
       "net_inflow": 0.12232033
     },
     {
@@ -8999,7 +8999,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 71.17,
+      "mktcap": 73.61,
       "net_inflow": 0.07216944
     },
     {
@@ -9017,7 +9017,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 44.65,
+      "mktcap": 43.37,
       "net_inflow": 0.00180592
     },
     {
@@ -9035,7 +9035,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 28.17,
+      "mktcap": 27.7,
       "net_inflow": -0.0025542
     },
     {
@@ -9053,7 +9053,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 23.24,
+      "mktcap": 22.64,
       "net_inflow": 0.0071886
     },
     {
@@ -9071,7 +9071,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 489.68,
+      "mktcap": 489.14,
       "net_inflow": 0.03399408
     },
     {
@@ -9089,7 +9089,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 21.35,
+      "mktcap": 20.78,
       "net_inflow": -0.0157266
     },
     {
@@ -9107,7 +9107,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 35.03,
+      "mktcap": 34.51,
       "net_inflow": -0.0882936
     },
     {
@@ -9125,7 +9125,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 50.92,
+      "mktcap": 48.22,
       "net_inflow": -0.16366509
     },
     {
@@ -9143,7 +9143,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 24.2,
+      "mktcap": 23.63,
       "net_inflow": 0.02867996
     },
     {
@@ -9161,7 +9161,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 37.02,
+      "mktcap": 35.53,
       "net_inflow": 0.38177351
     },
     {
@@ -9179,7 +9179,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 164.85,
+      "mktcap": 164.57,
       "net_inflow": -0.07079467
     },
     {
@@ -9197,7 +9197,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 270.82,
+      "mktcap": 271.72,
       "net_inflow": -1.22351225
     },
     {
@@ -9215,7 +9215,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-18",
-      "mktcap": 2238.32,
+      "mktcap": 2247.84,
       "net_inflow": 0.54645182
     },
     {
@@ -9233,7 +9233,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 102.57,
+      "mktcap": 98.07,
       "net_inflow": -0.02621487
     },
     {
@@ -9251,7 +9251,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-01",
-      "mktcap": 6707.52,
+      "mktcap": 6646.44,
       "net_inflow": -1.67832032
     },
     {
@@ -9269,7 +9269,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 18.82,
+      "mktcap": 18.23,
       "net_inflow": 0.00060378
     },
     {
@@ -9287,7 +9287,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 55.61,
+      "mktcap": 52.66,
       "net_inflow": -0.16939313
     },
     {
@@ -9305,7 +9305,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 212.41,
+      "mktcap": 207.15,
       "net_inflow": 0.03684399
     },
     {
@@ -9323,7 +9323,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 80.79,
+      "mktcap": 78.25,
       "net_inflow": 0.02165899
     },
     {
@@ -9341,7 +9341,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 22.14,
+      "mktcap": 21.45,
       "net_inflow": 0.00303937
     },
     {
@@ -9359,7 +9359,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 38.06,
+      "mktcap": 37.79,
       "net_inflow": 0.00381721
     },
     {
@@ -9377,7 +9377,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 29.92,
+      "mktcap": 29.29,
       "net_inflow": 0.01184435
     },
     {
@@ -9395,7 +9395,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 44.56,
+      "mktcap": 44.16,
       "net_inflow": 0.08099723
     },
     {
@@ -9413,7 +9413,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 24.74,
+      "mktcap": 24.28,
       "net_inflow": 0.01795019
     },
     {
@@ -9431,7 +9431,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 16.1,
+      "mktcap": 15.57,
       "net_inflow": -0.00614219
     },
     {
@@ -9449,7 +9449,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-08-20",
-      "mktcap": 11131.22,
+      "mktcap": 11079.85,
       "net_inflow": -1.45655168
     },
     {
@@ -9467,7 +9467,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-20",
-      "mktcap": 389.77,
+      "mktcap": 382.09,
       "net_inflow": -0.18616409
     },
     {
@@ -9485,7 +9485,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-24",
-      "mktcap": 1366.26,
+      "mktcap": 1350.62,
       "net_inflow": 0.00514489
     },
     {
@@ -9503,7 +9503,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 173.17,
+      "mktcap": 169.75,
       "net_inflow": 0.0272414
     },
     {
@@ -9521,7 +9521,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 36.3,
+      "mktcap": 36.09,
       "net_inflow": 0.00619536
     },
     {
@@ -9539,7 +9539,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 117.13,
+      "mktcap": 114.8,
       "net_inflow": -0.03618608
     },
     {
@@ -9557,7 +9557,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 57.8,
+      "mktcap": 55.06,
       "net_inflow": 0.03103023
     },
     {
@@ -9575,7 +9575,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 53.43,
+      "mktcap": 52.37,
       "net_inflow": -0.02253083
     },
     {
@@ -9593,7 +9593,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 62.33,
+      "mktcap": 58.57,
       "net_inflow": 0.11552267
     },
     {
@@ -9611,7 +9611,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 106.11,
+      "mktcap": 104.49,
       "net_inflow": -0.06713422
     },
     {
@@ -9629,7 +9629,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 49.42,
+      "mktcap": 48.49,
       "net_inflow": -0.19992894
     },
     {
@@ -9647,7 +9647,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 131.79,
+      "mktcap": 130.47,
       "net_inflow": 0.87028806
     },
     {
@@ -9665,7 +9665,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 77.02,
+      "mktcap": 75.66,
       "net_inflow": -0.04122335
     },
     {
@@ -9683,7 +9683,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 36.19,
+      "mktcap": 34.91,
       "net_inflow": 0.02221732
     },
     {
@@ -9701,7 +9701,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 41.8,
+      "mktcap": 40.7,
       "net_inflow": -0.01825126
     },
     {
@@ -9719,7 +9719,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 52.16,
+      "mktcap": 50.71,
       "net_inflow": -0.05872676
     },
     {
@@ -9755,7 +9755,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 148.55,
+      "mktcap": 146.06,
       "net_inflow": 0.08972595
     },
     {
@@ -9773,7 +9773,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 16.1,
+      "mktcap": 14.74,
       "net_inflow": 0.01342892
     },
     {
@@ -9791,7 +9791,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 68.67,
+      "mktcap": 68.23,
       "net_inflow": 0.01545281
     },
     {
@@ -9809,7 +9809,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 30.04,
+      "mktcap": 29.03,
       "net_inflow": -0.01219706
     },
     {
@@ -9827,7 +9827,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 47.45,
+      "mktcap": 45.6,
       "net_inflow": 0.01366645
     },
     {
@@ -9845,7 +9845,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 98.74,
+      "mktcap": 97.3,
       "net_inflow": 0.13377428
     },
     {
@@ -9863,7 +9863,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 341.35,
+      "mktcap": 334.41,
       "net_inflow": -0.29442075
     },
     {
@@ -9881,7 +9881,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-20",
-      "mktcap": 893.04,
+      "mktcap": 878.67,
       "net_inflow": -0.21780686
     },
     {
@@ -9899,7 +9899,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 335.44,
+      "mktcap": 335.94,
       "net_inflow": -0.00646153
     },
     {
@@ -9917,7 +9917,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 526.3,
+      "mktcap": 496.9,
       "net_inflow": -0.25024791
     },
     {
@@ -9935,7 +9935,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 59.35,
+      "mktcap": 58.11,
       "net_inflow": -0.00770894
     },
     {
@@ -9953,7 +9953,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 147.51,
+      "mktcap": 146.45,
       "net_inflow": -0.01101079
     },
     {
@@ -9971,7 +9971,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-01",
-      "mktcap": 34.51,
+      "mktcap": 33.92,
       "net_inflow": 0.03482548
     },
     {
@@ -9989,7 +9989,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 109.63,
+      "mktcap": 108.59,
       "net_inflow": -0.02231413
     },
     {
@@ -10007,7 +10007,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-01",
-      "mktcap": 89.07,
+      "mktcap": 86.57,
       "net_inflow": 0.04660867
     },
     {
@@ -10025,7 +10025,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 162.71,
+      "mktcap": 159.78,
       "net_inflow": 0.2220709
     },
     {
@@ -10043,7 +10043,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 1711.61,
+      "mktcap": 1782.37,
       "net_inflow": -0.02356963
     },
     {
@@ -10061,7 +10061,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 51.4,
+      "mktcap": 50.68,
       "net_inflow": 0.07441356
     },
     {
@@ -10079,7 +10079,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 157.09,
+      "mktcap": 154.01,
       "net_inflow": -0.04740197
     },
     {
@@ -10097,7 +10097,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 38.41,
+      "mktcap": 38.03,
       "net_inflow": -0.09590938
     },
     {
@@ -10115,7 +10115,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 23.58,
+      "mktcap": 24.45,
       "net_inflow": -0.00025971
     },
     {
@@ -10133,7 +10133,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-01",
-      "mktcap": 923.68,
+      "mktcap": 919.52,
       "net_inflow": -0.18229868
     },
     {
@@ -10151,7 +10151,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 46.23,
+      "mktcap": 44.31,
       "net_inflow": -0.00868757
     },
     {
@@ -10169,7 +10169,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 24.41,
+      "mktcap": 23.75,
       "net_inflow": -0.02528683
     },
     {
@@ -10187,7 +10187,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 139.61,
+      "mktcap": 137.57,
       "net_inflow": 0.07057287
     },
     {
@@ -10205,7 +10205,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 94.1,
+      "mktcap": 92.38,
       "net_inflow": -0.02706941
     },
     {
@@ -10223,7 +10223,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 138.45,
+      "mktcap": 137.41,
       "net_inflow": 0.03429036
     },
     {
@@ -10241,7 +10241,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 22.55,
+      "mktcap": 21.98,
       "net_inflow": -0.053621
     },
     {
@@ -10259,7 +10259,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 51.19,
+      "mktcap": 52.68,
       "net_inflow": 0.03592046
     },
     {
@@ -10277,7 +10277,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 41.0,
+      "mktcap": 40.01,
       "net_inflow": -0.06536502
     },
     {
@@ -10295,7 +10295,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 58.5,
+      "mktcap": 57.02,
       "net_inflow": 0.00319326
     },
     {
@@ -10313,7 +10313,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 155.62,
+      "mktcap": 141.29,
       "net_inflow": -1.45617376
     },
     {
@@ -10331,7 +10331,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-01",
-      "mktcap": 147.06,
+      "mktcap": 148.73,
       "net_inflow": 0.01346833
     },
     {
@@ -10349,7 +10349,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 45.33,
+      "mktcap": 49.8,
       "net_inflow": 0.52518018
     },
     {
@@ -10367,7 +10367,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 89.07,
+      "mktcap": 85.96,
       "net_inflow": -0.19137901
     },
     {
@@ -10385,7 +10385,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-01",
-      "mktcap": 239.46,
+      "mktcap": 238.44,
       "net_inflow": -0.03379365
     },
     {
@@ -10403,7 +10403,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 96.21,
+      "mktcap": 91.89,
       "net_inflow": -0.07658849
     },
     {
@@ -10421,7 +10421,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 79.53,
+      "mktcap": 76.3,
       "net_inflow": 0.03330728
     },
     {
@@ -10439,7 +10439,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 96.94,
+      "mktcap": 95.28,
       "net_inflow": -0.12291576
     },
     {
@@ -10457,7 +10457,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 24.83,
+      "mktcap": 23.26,
       "net_inflow": 0.4660087
     },
     {
@@ -10475,7 +10475,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 16.66,
+      "mktcap": 16.47,
       "net_inflow": 0.08141598
     },
     {
@@ -10493,7 +10493,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 77.16,
+      "mktcap": 74.59,
       "net_inflow": -0.02264612
     },
     {
@@ -10511,7 +10511,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 35.49,
+      "mktcap": 34.39,
       "net_inflow": -0.01780737
     },
     {
@@ -10529,7 +10529,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 15.31,
+      "mktcap": 15.11,
       "net_inflow": -0.00044332
     },
     {
@@ -10547,7 +10547,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 153.18,
+      "mktcap": 156.65,
       "net_inflow": 0.01811972
     },
     {
@@ -10565,7 +10565,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-24",
-      "mktcap": 2028.01,
+      "mktcap": 2046.61,
       "net_inflow": 1.07048037
     },
     {
@@ -10583,7 +10583,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 79.91,
+      "mktcap": 80.39,
       "net_inflow": 0.07995011
     },
     {
@@ -10601,7 +10601,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 34.7,
+      "mktcap": 34.18,
       "net_inflow": -0.17886082
     },
     {
@@ -10619,7 +10619,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 71.07,
+      "mktcap": 69.71,
       "net_inflow": -0.03106852
     },
     {
@@ -10637,7 +10637,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 21.76,
+      "mktcap": 21.58,
       "net_inflow": -0.00127829
     },
     {
@@ -10655,7 +10655,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 33.84,
+      "mktcap": 33.23,
       "net_inflow": -0.08809045
     },
     {
@@ -10673,7 +10673,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 92.7,
+      "mktcap": 89.28,
       "net_inflow": -0.06455598
     },
     {
@@ -10691,7 +10691,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 132.5,
+      "mktcap": 122.91,
       "net_inflow": 0.75951005
     },
     {
@@ -10709,7 +10709,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 25.49,
+      "mktcap": 24.84,
       "net_inflow": 0.02870336
     },
     {
@@ -10727,7 +10727,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 46.12,
+      "mktcap": 45.76,
       "net_inflow": 0.11987868
     },
     {
@@ -10745,7 +10745,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 126.94,
+      "mktcap": 127.33,
       "net_inflow": -0.04175884
     },
     {
@@ -10763,7 +10763,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 175.63,
+      "mktcap": 172.86,
       "net_inflow": 0.03227845
     },
     {
@@ -10781,7 +10781,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 194.17,
+      "mktcap": 190.51,
       "net_inflow": -0.02538244
     },
     {
@@ -10799,7 +10799,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 40.39,
+      "mktcap": 40.03,
       "net_inflow": 0.04477403
     },
     {
@@ -10817,7 +10817,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 55.02,
+      "mktcap": 54.58,
       "net_inflow": -0.03122993
     },
     {
@@ -10835,7 +10835,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 122.48,
+      "mktcap": 123.22,
       "net_inflow": 0.17707151
     },
     {
@@ -10853,7 +10853,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 766.17,
+      "mktcap": 765.38,
       "net_inflow": -0.0174782
     },
     {
@@ -10871,7 +10871,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 166.63,
+      "mktcap": 164.6,
       "net_inflow": -0.03687521
     },
     {
@@ -10889,7 +10889,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 42.3,
+      "mktcap": 44.33,
       "net_inflow": 0.03169353
     },
     {
@@ -10907,7 +10907,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 24.36,
+      "mktcap": 23.85,
       "net_inflow": -0.02553262
     },
     {
@@ -10925,7 +10925,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 323.04,
+      "mktcap": 317.38,
       "net_inflow": 0.16696812
     },
     {
@@ -10943,7 +10943,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 27.72,
+      "mktcap": 26.91,
       "net_inflow": 0.04286603
     },
     {
@@ -10961,7 +10961,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 46.25,
+      "mktcap": 39.55,
       "net_inflow": 0.25419054
     },
     {
@@ -10979,7 +10979,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 80.77,
+      "mktcap": 78.39,
       "net_inflow": 0.00189882
     },
     {
@@ -10997,7 +10997,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 37.38,
+      "mktcap": 36.42,
       "net_inflow": -0.01652679
     },
     {
@@ -11015,7 +11015,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 152.54,
+      "mktcap": 150.69,
       "net_inflow": -0.08991041
     },
     {
@@ -11033,7 +11033,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 263.99,
+      "mktcap": 258.44,
       "net_inflow": -0.01703399
     },
     {
@@ -11051,7 +11051,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 27.88,
+      "mktcap": 27.11,
       "net_inflow": -0.04127471
     },
     {
@@ -11069,7 +11069,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 183.71,
+      "mktcap": 186.36,
       "net_inflow": 0.00996176
     },
     {
@@ -11087,7 +11087,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 36.11,
+      "mktcap": 36.38,
       "net_inflow": -0.15094862
     },
     {
@@ -11105,7 +11105,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 52.81,
+      "mktcap": 51.99,
       "net_inflow": 0.02121515
     },
     {
@@ -11123,7 +11123,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-21",
-      "mktcap": 105.8,
+      "mktcap": 104.61,
       "net_inflow": -0.05001179
     },
     {
@@ -11141,7 +11141,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 72.8,
+      "mktcap": 71.41,
       "net_inflow": 0.33506573
     },
     {
@@ -11159,7 +11159,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-01",
-      "mktcap": 57.83,
+      "mktcap": 55.24,
       "net_inflow": 0.10095837
     },
     {
@@ -11177,7 +11177,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 25.72,
+      "mktcap": 25.17,
       "net_inflow": -0.00213847
     },
     {
@@ -11195,7 +11195,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 29.61,
+      "mktcap": 28.57,
       "net_inflow": -0.07882213
     },
     {
@@ -11213,7 +11213,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 26.59,
+      "mktcap": 25.78,
       "net_inflow": -0.03014364
     },
     {
@@ -11231,7 +11231,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 27.15,
+      "mktcap": 26.95,
       "net_inflow": -0.00270916
     },
     {
@@ -11249,7 +11249,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 24.53,
+      "mktcap": 23.64,
       "net_inflow": 0.00387238
     },
     {
@@ -11267,7 +11267,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 96.39,
+      "mktcap": 93.95,
       "net_inflow": -0.12425112
     },
     {
@@ -11285,7 +11285,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 70.68,
+      "mktcap": 68.87,
       "net_inflow": -0.04289693
     },
     {
@@ -11303,7 +11303,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-20",
-      "mktcap": 100.48,
+      "mktcap": 96.55,
       "net_inflow": 0.1913118
     },
     {
@@ -11321,7 +11321,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 41.72,
+      "mktcap": 40.93,
       "net_inflow": -0.00363624
     },
     {
@@ -11339,7 +11339,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 200.41,
+      "mktcap": 198.84,
       "net_inflow": -0.02860958
     },
     {
@@ -11357,7 +11357,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 46.65,
+      "mktcap": 45.37,
       "net_inflow": -0.0006988
     },
     {
@@ -11375,7 +11375,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 24.4,
+      "mktcap": 23.52,
       "net_inflow": 0.0186327
     },
     {
@@ -11393,7 +11393,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 329.19,
+      "mktcap": 332.01,
       "net_inflow": -0.02852775
     },
     {
@@ -11411,7 +11411,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-10-05",
-      "mktcap": 18563.71,
+      "mktcap": 18848.36,
       "net_inflow": -1.7622808
     },
     {
@@ -11429,7 +11429,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 380.03,
+      "mktcap": 375.95,
       "net_inflow": -0.04395257
     },
     {
@@ -11447,7 +11447,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 152.99,
+      "mktcap": 149.29,
       "net_inflow": 0.3350614
     },
     {
@@ -11465,7 +11465,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 216.93,
+      "mktcap": 216.89,
       "net_inflow": -0.09407511
     },
     {
@@ -11483,7 +11483,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-21",
-      "mktcap": 27.28,
+      "mktcap": 26.56,
       "net_inflow": -0.01097235
     },
     {
@@ -11501,7 +11501,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 36.87,
+      "mktcap": 35.98,
       "net_inflow": -0.03000352
     },
     {
@@ -11519,7 +11519,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 563.52,
+      "mktcap": 552.74,
       "net_inflow": 0.78558744
     },
     {
@@ -11537,7 +11537,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 147.21,
+      "mktcap": 144.92,
       "net_inflow": 0.03150778
     },
     {
@@ -11555,7 +11555,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 316.18,
+      "mktcap": 306.45,
       "net_inflow": -0.68693283
     },
     {
@@ -11573,7 +11573,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-20",
-      "mktcap": 38.97,
+      "mktcap": 37.8,
       "net_inflow": 0.1174861
     },
     {
@@ -11591,7 +11591,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 30.98,
+      "mktcap": 30.18,
       "net_inflow": -0.20769937
     },
     {
@@ -11609,7 +11609,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-20",
-      "mktcap": 67.71,
+      "mktcap": 65.41,
       "net_inflow": -0.00401144
     },
     {
@@ -11627,7 +11627,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 66.93,
+      "mktcap": 64.84,
       "net_inflow": -0.0721134
     },
     {
@@ -11645,7 +11645,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 67.06,
+      "mktcap": 64.93,
       "net_inflow": 0.06042072
     },
     {
@@ -11663,7 +11663,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 19.29,
+      "mktcap": 18.49,
       "net_inflow": -0.01532959
     },
     {
@@ -11681,7 +11681,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-20",
-      "mktcap": 51.28,
+      "mktcap": 50.55,
       "net_inflow": 0.02419689
     },
     {
@@ -11699,7 +11699,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 44.99,
+      "mktcap": 45.85,
       "net_inflow": -0.10295929
     },
     {
@@ -11717,7 +11717,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 82.73,
+      "mktcap": 81.41,
       "net_inflow": 0.03508822
     },
     {
@@ -11735,7 +11735,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 25.97,
+      "mktcap": 24.16,
       "net_inflow": 0.07630559
     },
     {
@@ -11753,7 +11753,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 21.74,
+      "mktcap": 20.66,
       "net_inflow": 0.0418582
     },
     {
@@ -11771,7 +11771,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 132.64,
+      "mktcap": 132.32,
       "net_inflow": -0.00904682
     },
     {
@@ -11789,7 +11789,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 29.93,
+      "mktcap": 29.21,
       "net_inflow": 0.01203993
     },
     {
@@ -11807,7 +11807,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 56.94,
+      "mktcap": 55.12,
       "net_inflow": -0.30827327
     },
     {
@@ -11825,7 +11825,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-10-05",
-      "mktcap": 1033.08,
+      "mktcap": 1036.4,
       "net_inflow": -0.36670688
     },
     {
@@ -11843,7 +11843,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 5702.61,
+      "mktcap": 5533.82,
       "net_inflow": -15.89054128
     },
     {
@@ -11861,7 +11861,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 32.25,
+      "mktcap": 31.3,
       "net_inflow": -0.14773516
     },
     {
@@ -11879,7 +11879,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 47.78,
+      "mktcap": 46.53,
       "net_inflow": 0.02669546
     },
     {
@@ -11897,7 +11897,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 52.01,
+      "mktcap": 50.75,
       "net_inflow": -0.02698665
     },
     {
@@ -11915,7 +11915,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 179.57,
+      "mktcap": 173.2,
       "net_inflow": -0.00917472
     },
     {
@@ -11933,7 +11933,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 112.18,
+      "mktcap": 108.74,
       "net_inflow": -0.01290635
     },
     {
@@ -11951,7 +11951,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 125.03,
+      "mktcap": 122.88,
       "net_inflow": -0.11000537
     },
     {
@@ -11969,7 +11969,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 86.31,
+      "mktcap": 84.69,
       "net_inflow": -0.68354057
     },
     {
@@ -11987,7 +11987,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 31.0,
+      "mktcap": 30.23,
       "net_inflow": -0.0150514
     },
     {
@@ -12005,7 +12005,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 49.1,
+      "mktcap": 46.98,
       "net_inflow": 0.0949045
     },
     {
@@ -12023,7 +12023,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 31.43,
+      "mktcap": 30.89,
       "net_inflow": 0.00960463
     },
     {
@@ -12041,7 +12041,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 18.67,
+      "mktcap": 18.11,
       "net_inflow": -0.00988208
     },
     {
@@ -12059,7 +12059,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 19.88,
+      "mktcap": 19.26,
       "net_inflow": -0.09331945
     },
     {
@@ -12077,7 +12077,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 77.04,
+      "mktcap": 75.45,
       "net_inflow": -0.00915939
     },
     {
@@ -12095,7 +12095,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 35.51,
+      "mktcap": 34.34,
       "net_inflow": 0.0292558
     },
     {
@@ -12113,7 +12113,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 65.25,
+      "mktcap": 64.45,
       "net_inflow": -0.35298144
     },
     {
@@ -12131,7 +12131,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 100.99,
+      "mktcap": 101.72,
       "net_inflow": 0.0206049
     },
     {
@@ -12149,7 +12149,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 66.23,
+      "mktcap": 65.54,
       "net_inflow": -0.01879488
     },
     {
@@ -12167,7 +12167,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 20.09,
+      "mktcap": 19.45,
       "net_inflow": 0.00051
     },
     {
@@ -12185,7 +12185,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 88.74,
+      "mktcap": 87.18,
       "net_inflow": 0.01885819
     },
     {
@@ -12203,7 +12203,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 44.84,
+      "mktcap": 43.63,
       "net_inflow": 0.0057189
     },
     {
@@ -12221,7 +12221,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 46.44,
+      "mktcap": 45.63,
       "net_inflow": 0.00779773
     },
     {
@@ -12239,7 +12239,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 160.85,
+      "mktcap": 159.11,
       "net_inflow": -0.00321706
     },
     {
@@ -12257,7 +12257,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 529.28,
+      "mktcap": 528.97,
       "net_inflow": -0.09872776
     },
     {
@@ -12275,7 +12275,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 37.97,
+      "mktcap": 37.1,
       "net_inflow": -0.02398999
     },
     {
@@ -12293,7 +12293,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 90.34,
+      "mktcap": 87.42,
       "net_inflow": -0.16018822
     },
     {
@@ -12311,7 +12311,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 26.59,
+      "mktcap": 25.59,
       "net_inflow": 0.02387507
     },
     {
@@ -12329,7 +12329,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-01",
-      "mktcap": 35.18,
+      "mktcap": 34.35,
       "net_inflow": 0.00181222
     },
     {
@@ -12347,7 +12347,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-01",
-      "mktcap": 214.89,
+      "mktcap": 210.71,
       "net_inflow": 0.20361304
     },
     {
@@ -12365,7 +12365,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 34.88,
+      "mktcap": 33.47,
       "net_inflow": 0.01278565
     },
     {
@@ -12383,7 +12383,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 46.7,
+      "mktcap": 44.88,
       "net_inflow": -0.03164499
     },
     {
@@ -12401,7 +12401,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 61.5,
+      "mktcap": 59.32,
       "net_inflow": 0.05429516
     },
     {
@@ -12419,7 +12419,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 76.14,
+      "mktcap": 74.13,
       "net_inflow": 0.02274111
     },
     {
@@ -12437,7 +12437,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 48.41,
+      "mktcap": 46.8,
       "net_inflow": -0.00016968
     },
     {
@@ -12455,7 +12455,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 20.51,
+      "mktcap": 19.82,
       "net_inflow": -0.00489537
     },
     {
@@ -12473,7 +12473,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 181.11,
+      "mktcap": 177.59,
       "net_inflow": -0.48483087
     },
     {
@@ -12491,7 +12491,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 65.84,
+      "mktcap": 64.4,
       "net_inflow": -0.06088286
     },
     {
@@ -12509,7 +12509,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-01",
-      "mktcap": 37.65,
+      "mktcap": 36.17,
       "net_inflow": -0.0222215
     },
     {
@@ -12527,7 +12527,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 41.43,
+      "mktcap": 40.66,
       "net_inflow": -0.05570808
     },
     {
@@ -12545,7 +12545,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 174.83,
+      "mktcap": 161.76,
       "net_inflow": 1.01467804
     },
     {
@@ -12563,7 +12563,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-20",
-      "mktcap": 53.24,
+      "mktcap": 52.65,
       "net_inflow": -0.02676614
     },
     {
@@ -12581,7 +12581,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 461.76,
+      "mktcap": 455.75,
       "net_inflow": 0.05663223
     },
     {
@@ -12599,7 +12599,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 36.69,
+      "mktcap": 36.35,
       "net_inflow": -0.01558229
     },
     {
@@ -12617,7 +12617,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 86.5,
+      "mktcap": 85.76,
       "net_inflow": -0.08167029
     },
     {
@@ -12635,7 +12635,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 43.63,
+      "mktcap": 43.05,
       "net_inflow": 0.01764807
     },
     {
@@ -12653,7 +12653,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 43.83,
+      "mktcap": 48.2,
       "net_inflow": -0.23258006
     },
     {
@@ -12671,7 +12671,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 36.12,
+      "mktcap": 34.36,
       "net_inflow": -0.52592909
     },
     {
@@ -12689,7 +12689,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 33.82,
+      "mktcap": 32.91,
       "net_inflow": 0.0194307
     },
     {
@@ -12707,7 +12707,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 39.26,
+      "mktcap": 38.53,
       "net_inflow": -0.04564291
     },
     {
@@ -12725,7 +12725,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 287.93,
+      "mktcap": 285.48,
       "net_inflow": 0.03937065
     },
     {
@@ -12743,7 +12743,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-01",
-      "mktcap": 19.74,
+      "mktcap": 21.71,
       "net_inflow": 0.59660848
     },
     {
@@ -12761,7 +12761,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-18",
-      "mktcap": 1400.91,
+      "mktcap": 1407.17,
       "net_inflow": 0.05075836
     },
     {
@@ -12779,7 +12779,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 41.82,
+      "mktcap": 39.95,
       "net_inflow": 0.00313771
     },
     {
@@ -12797,7 +12797,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 38.63,
+      "mktcap": 37.69,
       "net_inflow": -0.00529646
     },
     {
@@ -12815,7 +12815,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 78.81,
+      "mktcap": 75.29,
       "net_inflow": -0.22332766
     },
     {
@@ -12833,7 +12833,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 87.44,
+      "mktcap": 86.51,
       "net_inflow": -0.03582687
     },
     {
@@ -12851,7 +12851,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 26.63,
+      "mktcap": 26.25,
       "net_inflow": 0.03482785
     },
     {
@@ -12869,7 +12869,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 86.34,
+      "mktcap": 83.17,
       "net_inflow": -0.31912972
     },
     {
@@ -12887,7 +12887,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 80.93,
+      "mktcap": 72.81,
       "net_inflow": -0.12755402
     },
     {
@@ -12905,7 +12905,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 58.26,
+      "mktcap": 55.65,
       "net_inflow": 0.21041272
     },
     {
@@ -12923,7 +12923,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 129.64,
+      "mktcap": 125.79,
       "net_inflow": 0.12385958
     },
     {
@@ -12941,7 +12941,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 42.04,
+      "mktcap": 40.76,
       "net_inflow": 0.01255741
     },
     {
@@ -12959,7 +12959,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 111.66,
+      "mktcap": 109.48,
       "net_inflow": -0.2981421
     },
     {
@@ -12977,7 +12977,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 274.12,
+      "mktcap": 301.54,
       "net_inflow": -11.29284256
     },
     {
@@ -12995,7 +12995,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 32.04,
+      "mktcap": 30.67,
       "net_inflow": 0.02823196
     },
     {
@@ -13013,7 +13013,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 40.87,
+      "mktcap": 39.94,
       "net_inflow": -0.23844423
     },
     {
@@ -13031,7 +13031,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 115.58,
+      "mktcap": 114.46,
       "net_inflow": 0.00890563
     },
     {
@@ -13049,7 +13049,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 77.2,
+      "mktcap": 75.62,
       "net_inflow": -0.9224696
     },
     {
@@ -13067,7 +13067,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 193.16,
+      "mktcap": 189.94,
       "net_inflow": 0.01207675
     },
     {
@@ -13085,7 +13085,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 32.24,
+      "mktcap": 31.37,
       "net_inflow": -0.0153065
     },
     {
@@ -13103,7 +13103,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 12.53,
+      "mktcap": 12.03,
       "net_inflow": -0.01423695
     },
     {
@@ -13121,7 +13121,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 108.1,
+      "mktcap": 114.35,
       "net_inflow": 0.35505212
     },
     {
@@ -13139,7 +13139,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-08-25",
-      "mktcap": 416.08,
+      "mktcap": 406.11,
       "net_inflow": -0.34437819
     },
     {
@@ -13157,7 +13157,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 66.05,
+      "mktcap": 64.51,
       "net_inflow": 0.09359176
     },
     {
@@ -13175,7 +13175,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 46.89,
+      "mktcap": 44.64,
       "net_inflow": 0.65568641
     },
     {
@@ -13193,7 +13193,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-01",
-      "mktcap": 376.08,
+      "mktcap": 355.76,
       "net_inflow": 0.4225996
     },
     {
@@ -13211,7 +13211,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 171.09,
+      "mktcap": 166.02,
       "net_inflow": 0.19564212
     },
     {
@@ -13229,7 +13229,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 23.27,
+      "mktcap": 22.67,
       "net_inflow": -0.00808868
     },
     {
@@ -13247,7 +13247,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 101.74,
+      "mktcap": 103.03,
       "net_inflow": -0.07756357
     },
     {
@@ -13265,7 +13265,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 424.97,
+      "mktcap": 416.69,
       "net_inflow": -2.9713152
     },
     {
@@ -13283,7 +13283,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 51.2,
+      "mktcap": 50.33,
       "net_inflow": 0.02220726
     },
     {
@@ -13301,7 +13301,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 1131.1,
+      "mktcap": 1128.87,
       "net_inflow": -0.08188867
     },
     {
@@ -13319,7 +13319,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 112.24,
+      "mktcap": 109.44,
       "net_inflow": -0.02727906
     },
     {
@@ -13337,7 +13337,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 44.18,
+      "mktcap": 42.99,
       "net_inflow": -0.24036297
     },
     {
@@ -13355,7 +13355,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 52.31,
+      "mktcap": 51.04,
       "net_inflow": -0.00071188
     },
     {
@@ -13373,7 +13373,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 117.7,
+      "mktcap": 112.15,
       "net_inflow": 0.28505029
     },
     {
@@ -13391,7 +13391,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 58.65,
+      "mktcap": 57.03,
       "net_inflow": -0.16092221
     },
     {
@@ -13409,7 +13409,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-24",
-      "mktcap": 186.35,
+      "mktcap": 184.96,
       "net_inflow": -0.03607021
     },
     {
@@ -13427,7 +13427,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 33.92,
+      "mktcap": 32.98,
       "net_inflow": 0.02031841
     },
     {
@@ -13445,7 +13445,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 32.64,
+      "mktcap": 29.43,
       "net_inflow": 0.28615133
     },
     {
@@ -13463,7 +13463,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 130.98,
+      "mktcap": 128.89,
       "net_inflow": 0.15199952
     },
     {
@@ -13481,7 +13481,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 573.53,
+      "mktcap": 598.64,
       "net_inflow": 0.0047839
     },
     {
@@ -13499,7 +13499,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 136.43,
+      "mktcap": 132.54,
       "net_inflow": 0.26009969
     },
     {
@@ -13517,7 +13517,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-20",
-      "mktcap": 24.34,
+      "mktcap": 23.29,
       "net_inflow": 0.01083034
     },
     {
@@ -13535,7 +13535,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 81.42,
+      "mktcap": 80.36,
       "net_inflow": -0.02851439
     },
     {
@@ -13553,7 +13553,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-18",
-      "mktcap": 731.92,
+      "mktcap": 702.68,
       "net_inflow": 0.01328556
     },
     {
@@ -13571,7 +13571,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 75.44,
+      "mktcap": 73.56,
       "net_inflow": -0.01256286
     },
     {
@@ -13589,7 +13589,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 16.44,
+      "mktcap": 16.12,
       "net_inflow": -0.01236656
     },
     {
@@ -13607,7 +13607,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 66.37,
+      "mktcap": 65.0,
       "net_inflow": 0.30388438
     },
     {
@@ -13625,7 +13625,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 142.76,
+      "mktcap": 155.4,
       "net_inflow": 0.35636511
     },
     {
@@ -13643,7 +13643,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 165.47,
+      "mktcap": 162.83,
       "net_inflow": 0.01048175
     },
     {
@@ -13661,7 +13661,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 229.85,
+      "mktcap": 230.21,
       "net_inflow": -0.06681519
     },
     {
@@ -13679,7 +13679,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-21",
-      "mktcap": 1074.26,
+      "mktcap": 1064.71,
       "net_inflow": -0.07680091
     },
     {
@@ -13697,7 +13697,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 33.18,
+      "mktcap": 33.24,
       "net_inflow": 0.02407382
     },
     {
@@ -13715,7 +13715,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-01",
-      "mktcap": 89.49,
+      "mktcap": 85.77,
       "net_inflow": 0.27637821
     },
     {
@@ -13733,7 +13733,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 45.7,
+      "mktcap": 44.02,
       "net_inflow": 0.58266917
     },
     {
@@ -13751,7 +13751,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 21.86,
+      "mktcap": 21.2,
       "net_inflow": -0.03176826
     },
     {
@@ -13769,7 +13769,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 171.33,
+      "mktcap": 168.67,
       "net_inflow": 0.05974044
     },
     {
@@ -13787,7 +13787,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 41.18,
+      "mktcap": 40.09,
       "net_inflow": -0.04361385
     },
     {
@@ -13805,7 +13805,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 32.32,
+      "mktcap": 31.62,
       "net_inflow": -0.02259349
     },
     {
@@ -13823,7 +13823,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 308.62,
+      "mktcap": 307.71,
       "net_inflow": -0.01003048
     },
     {
@@ -13841,7 +13841,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 57.82,
+      "mktcap": 57.31,
       "net_inflow": -0.07145857
     },
     {
@@ -13859,7 +13859,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 97.42,
+      "mktcap": 95.26,
       "net_inflow": -0.15006381
     },
     {
@@ -13877,7 +13877,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 88.97,
+      "mktcap": 96.93,
       "net_inflow": -0.1190509
     },
     {
@@ -13895,7 +13895,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 117.54,
+      "mktcap": 119.33,
       "net_inflow": 0.23021073
     },
     {
@@ -13913,7 +13913,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 88.88,
+      "mktcap": 86.37,
       "net_inflow": 0.00184023
     },
     {
@@ -13931,7 +13931,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 179.31,
+      "mktcap": 172.06,
       "net_inflow": -0.21691872
     },
     {
@@ -13949,7 +13949,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 222.63,
+      "mktcap": 216.76,
       "net_inflow": -0.2128344
     },
     {
@@ -13967,7 +13967,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 58.85,
+      "mktcap": 56.68,
       "net_inflow": -0.1202833
     },
     {
@@ -13985,7 +13985,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 143.36,
+      "mktcap": 142.9,
       "net_inflow": -0.06765426
     },
     {
@@ -14003,7 +14003,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 228.35,
+      "mktcap": 230.91,
       "net_inflow": 0.0540591
     },
     {
@@ -14021,7 +14021,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 285.27,
+      "mktcap": 285.93,
       "net_inflow": -0.66535739
     },
     {
@@ -14039,7 +14039,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 308.18,
+      "mktcap": 308.62,
       "net_inflow": -0.0577027
     },
     {
@@ -14057,7 +14057,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 64.44,
+      "mktcap": 66.17,
       "net_inflow": -1.50650756
     },
     {
@@ -14075,7 +14075,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 150.97,
+      "mktcap": 143.63,
       "net_inflow": -0.01572711
     },
     {
@@ -14093,7 +14093,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 40.24,
+      "mktcap": 38.94,
       "net_inflow": -0.09986381
     },
     {
@@ -14111,7 +14111,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 24.63,
+      "mktcap": 23.72,
       "net_inflow": -0.02682713
     },
     {
@@ -14129,7 +14129,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 50.36,
+      "mktcap": 49.03,
       "net_inflow": 0.08588344
     },
     {
@@ -14147,7 +14147,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 46.02,
+      "mktcap": 44.81,
       "net_inflow": -0.00442511
     },
     {
@@ -14165,7 +14165,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 229.8,
+      "mktcap": 230.82,
       "net_inflow": -0.15643454
     },
     {
@@ -14183,7 +14183,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 100.9,
+      "mktcap": 101.62,
       "net_inflow": -0.01569014
     },
     {
@@ -14201,7 +14201,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 424.02,
+      "mktcap": 418.18,
       "net_inflow": 0.05625882
     },
     {
@@ -14219,7 +14219,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 21.0,
+      "mktcap": 20.31,
       "net_inflow": -0.00303658
     },
     {
@@ -14237,7 +14237,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 19.29,
+      "mktcap": 18.77,
       "net_inflow": 0.10370726
     },
     {
@@ -14255,7 +14255,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 29.14,
+      "mktcap": 28.27,
       "net_inflow": 0.00689661
     },
     {
@@ -14273,7 +14273,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 94.02,
+      "mktcap": 92.04,
       "net_inflow": -0.16004365
     },
     {
@@ -14291,7 +14291,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 57.16,
+      "mktcap": 56.21,
       "net_inflow": 0.22471992
     },
     {
@@ -14309,7 +14309,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 508.87,
+      "mktcap": 502.43,
       "net_inflow": 0.0533654
     },
     {
@@ -14327,7 +14327,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 49.08,
+      "mktcap": 47.85,
       "net_inflow": -0.00954657
     },
     {
@@ -14345,7 +14345,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 42.6,
+      "mktcap": 44.18,
       "net_inflow": 0.07546783
     },
     {
@@ -14363,7 +14363,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 40.88,
+      "mktcap": 40.24,
       "net_inflow": -0.00205277
     },
     {
@@ -14381,7 +14381,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 18.04,
+      "mktcap": 17.65,
       "net_inflow": -0.02244513
     },
     {
@@ -14399,7 +14399,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 60.61,
+      "mktcap": 59.21,
       "net_inflow": 0.17481983
     },
     {
@@ -14417,7 +14417,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 28.49,
+      "mktcap": 27.9,
       "net_inflow": -0.04817489
     },
     {
@@ -14435,7 +14435,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-20",
-      "mktcap": 310.74,
+      "mktcap": 311.48,
       "net_inflow": 0.44413401
     },
     {
@@ -14453,7 +14453,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 20.8,
+      "mktcap": 20.54,
       "net_inflow": 0.02464833
     },
     {
@@ -14471,7 +14471,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 37.3,
+      "mktcap": 36.32,
       "net_inflow": -0.00307778
     },
     {
@@ -14489,7 +14489,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 70.02,
+      "mktcap": 69.76,
       "net_inflow": -0.40424748
     },
     {
@@ -14507,7 +14507,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 195.02,
+      "mktcap": 193.64,
       "net_inflow": 0.00942025
     },
     {
@@ -14525,7 +14525,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 34.88,
+      "mktcap": 33.56,
       "net_inflow": 0.12995712
     },
     {
@@ -14543,7 +14543,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 92.79,
+      "mktcap": 92.13,
       "net_inflow": -0.00955124
     },
     {
@@ -14561,7 +14561,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-01",
-      "mktcap": 53.13,
+      "mktcap": 47.83,
       "net_inflow": -0.32270506
     },
     {
@@ -14579,7 +14579,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-10-01",
-      "mktcap": 277.57,
+      "mktcap": 273.11,
       "net_inflow": -0.62266939
     },
     {
@@ -14597,7 +14597,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 39.99,
+      "mktcap": 39.05,
       "net_inflow": 0.07723173
     },
     {
@@ -14615,7 +14615,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 74.08,
+      "mktcap": 70.69,
       "net_inflow": 1.19091773
     },
     {
@@ -14633,7 +14633,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 46.24,
+      "mktcap": 47.64,
       "net_inflow": 0.04234955
     },
     {
@@ -14651,7 +14651,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 92.13,
+      "mktcap": 94.97,
       "net_inflow": 0.04554301
     },
     {
@@ -14669,7 +14669,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 41.83,
+      "mktcap": 48.16,
       "net_inflow": 0.13937407
     },
     {
@@ -14687,7 +14687,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 33.66,
+      "mktcap": 33.19,
       "net_inflow": -0.01819352
     },
     {
@@ -14705,7 +14705,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 113.31,
+      "mktcap": 112.78,
       "net_inflow": 0.18912174
     },
     {
@@ -14723,7 +14723,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 48.67,
+      "mktcap": 47.64,
       "net_inflow": -0.02648927
     },
     {
@@ -14741,7 +14741,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 21.13,
+      "mktcap": 20.18,
       "net_inflow": -0.02010352
     },
     {
@@ -14759,7 +14759,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 71.51,
+      "mktcap": 70.12,
       "net_inflow": 0.00438269
     },
     {
@@ -14777,7 +14777,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 68.7,
+      "mktcap": 72.3,
       "net_inflow": 0.02273309
     },
     {
@@ -14795,7 +14795,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 357.49,
+      "mktcap": 346.55,
       "net_inflow": -0.09818405
     },
     {
@@ -14813,7 +14813,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-18",
-      "mktcap": 35.54,
+      "mktcap": 34.66,
       "net_inflow": 0.00554323
     },
     {
@@ -14831,7 +14831,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 1550.82,
+      "mktcap": 1538.18,
       "net_inflow": -0.01522295
     },
     {
@@ -14849,7 +14849,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 81.94,
+      "mktcap": 80.77,
       "net_inflow": 0.03213341
     },
     {
@@ -14867,7 +14867,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 25.95,
+      "mktcap": 24.7,
       "net_inflow": 0.03683284
     },
     {
@@ -14885,7 +14885,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 17.65,
+      "mktcap": 17.23,
       "net_inflow": -0.01902016
     },
     {
@@ -14903,7 +14903,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 99.76,
+      "mktcap": 108.66,
       "net_inflow": 1.94857879
     },
     {
@@ -14921,7 +14921,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 27.73,
+      "mktcap": 27.14,
       "net_inflow": -0.2124454
     },
     {
@@ -14939,7 +14939,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 116.33,
+      "mktcap": 113.73,
       "net_inflow": -0.0075642
     },
     {
@@ -14957,7 +14957,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 70.35,
+      "mktcap": 68.46,
       "net_inflow": -0.18919513
     },
     {
@@ -14975,7 +14975,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 29.95,
+      "mktcap": 29.22,
       "net_inflow": -0.01364568
     },
     {
@@ -14993,7 +14993,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-01",
-      "mktcap": 60.86,
+      "mktcap": 59.3,
       "net_inflow": 0.01406775
     },
     {
@@ -15011,7 +15011,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 86.96,
+      "mktcap": 85.97,
       "net_inflow": -0.04849518
     },
     {
@@ -15029,7 +15029,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 246.85,
+      "mktcap": 228.72,
       "net_inflow": 2.4592487
     },
     {
@@ -15047,7 +15047,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 57.65,
+      "mktcap": 57.27,
       "net_inflow": 0.16159771
     },
     {
@@ -15065,7 +15065,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 238.46,
+      "mktcap": 233.59,
       "net_inflow": 0.21373695
     },
     {
@@ -15083,7 +15083,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 14.14,
+      "mktcap": 13.57,
       "net_inflow": 0.02063751
     },
     {
@@ -15101,7 +15101,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 37.31,
+      "mktcap": 36.18,
       "net_inflow": 0.05222538
     },
     {
@@ -15119,7 +15119,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 144.08,
+      "mktcap": 140.78,
       "net_inflow": 1.20631638
     },
     {
@@ -15137,7 +15137,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 78.94,
+      "mktcap": 76.37,
       "net_inflow": -0.02869953
     },
     {
@@ -15155,7 +15155,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 49.48,
+      "mktcap": 48.44,
       "net_inflow": -0.02139745
     },
     {
@@ -15173,7 +15173,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 22.55,
+      "mktcap": 22.2,
       "net_inflow": 0.15823965
     },
     {
@@ -15191,7 +15191,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 14.73,
+      "mktcap": 14.35,
       "net_inflow": -0.01793197
     },
     {
@@ -15209,7 +15209,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 54.51,
+      "mktcap": 53.43,
       "net_inflow": 0.01712734
     },
     {
@@ -15227,7 +15227,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 35.53,
+      "mktcap": 34.85,
       "net_inflow": 0.0523097
     },
     {
@@ -15245,7 +15245,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 29.65,
+      "mktcap": 28.83,
       "net_inflow": -0.06513458
     },
     {
@@ -15263,7 +15263,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 24.29,
+      "mktcap": 23.74,
       "net_inflow": -0.00030472
     },
     {
@@ -15281,7 +15281,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 40.47,
+      "mktcap": 40.39,
       "net_inflow": 0.00814991
     },
     {
@@ -15299,7 +15299,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 88.77,
+      "mktcap": 84.96,
       "net_inflow": 0.24231306
     },
     {
@@ -15317,7 +15317,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 25.2,
+      "mktcap": 25.77,
       "net_inflow": 0.43800759
     },
     {
@@ -15335,7 +15335,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 79.94,
+      "mktcap": 78.09,
       "net_inflow": -0.03009855
     },
     {
@@ -15353,7 +15353,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 129.61,
+      "mktcap": 127.87,
       "net_inflow": 0.01177491
     },
     {
@@ -15371,7 +15371,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 248.39,
+      "mktcap": 243.39,
       "net_inflow": -0.80446525
     },
     {
@@ -15389,7 +15389,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 300.89,
+      "mktcap": 298.63,
       "net_inflow": 0.61652677
     },
     {
@@ -15407,7 +15407,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 49.39,
+      "mktcap": 48.27,
       "net_inflow": 0.00033118
     },
     {
@@ -15425,7 +15425,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 19.39,
+      "mktcap": 18.73,
       "net_inflow": 0.01841642
     },
     {
@@ -15443,7 +15443,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-20",
-      "mktcap": 282.13,
+      "mktcap": 276.86,
       "net_inflow": -1.23088518
     },
     {
@@ -15461,7 +15461,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 41.68,
+      "mktcap": 40.53,
       "net_inflow": 0.05698719
     },
     {
@@ -15479,7 +15479,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 665.08,
+      "mktcap": 651.06,
       "net_inflow": -0.0516796
     },
     {
@@ -15497,7 +15497,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 47.2,
+      "mktcap": 46.48,
       "net_inflow": -0.11875997
     },
     {
@@ -15515,7 +15515,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 170.1,
+      "mktcap": 163.64,
       "net_inflow": 0.06629216
     },
     {
@@ -15533,7 +15533,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 215.37,
+      "mktcap": 208.21,
       "net_inflow": -0.29359885
     },
     {
@@ -15551,7 +15551,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 67.9,
+      "mktcap": 64.83,
       "net_inflow": -0.01334889
     },
     {
@@ -15569,7 +15569,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 329.16,
+      "mktcap": 322.95,
       "net_inflow": -0.05105719
     },
     {
@@ -15587,7 +15587,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 38.72,
+      "mktcap": 37.94,
       "net_inflow": -0.02404906
     },
     {
@@ -15605,7 +15605,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 64.36,
+      "mktcap": 58.21,
       "net_inflow": 0.66457427
     },
     {
@@ -15623,7 +15623,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 65.51,
+      "mktcap": 63.76,
       "net_inflow": -0.25102047
     },
     {
@@ -15641,7 +15641,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 58.88,
+      "mktcap": 57.67,
       "net_inflow": 0.01607895
     },
     {
@@ -15659,7 +15659,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 86.97,
+      "mktcap": 85.82,
       "net_inflow": -0.01862825
     },
     {
@@ -15677,7 +15677,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 152.57,
+      "mktcap": 148.49,
       "net_inflow": 0.08368635
     },
     {
@@ -15695,7 +15695,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 107.1,
+      "mktcap": 101.69,
       "net_inflow": 1.15625126
     },
     {
@@ -15713,7 +15713,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 49.74,
+      "mktcap": 48.76,
       "net_inflow": -0.02440389
     },
     {
@@ -15731,7 +15731,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 34.81,
+      "mktcap": 34.31,
       "net_inflow": -0.01117811
     },
     {
@@ -15749,7 +15749,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 316.67,
+      "mktcap": 314.15,
       "net_inflow": -0.06146464
     },
     {
@@ -15767,7 +15767,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 90.82,
+      "mktcap": 87.39,
       "net_inflow": -0.10580448
     },
     {
@@ -15785,7 +15785,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 176.23,
+      "mktcap": 175.17,
       "net_inflow": 0.21110511
     },
     {
@@ -15803,7 +15803,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-24",
-      "mktcap": 33.83,
+      "mktcap": 32.9,
       "net_inflow": 0.22119769
     },
     {
@@ -15821,7 +15821,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 48.23,
+      "mktcap": 46.83,
       "net_inflow": 0.01198425
     },
     {
@@ -15839,7 +15839,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 77.93,
+      "mktcap": 76.07,
       "net_inflow": -0.08867219
     },
     {
@@ -15857,7 +15857,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 59.41,
+      "mktcap": 56.48,
       "net_inflow": 0.66859185
     },
     {
@@ -15875,7 +15875,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 42.32,
+      "mktcap": 38.95,
       "net_inflow": -0.30738896
     },
     {
@@ -15893,7 +15893,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-25",
-      "mktcap": 34.37,
+      "mktcap": 30.11,
       "net_inflow": 0.00489178
     },
     {
@@ -15911,7 +15911,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-01",
-      "mktcap": 145.11,
+      "mktcap": 142.31,
       "net_inflow": 0.05278848
     },
     {
@@ -15929,7 +15929,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 99.83,
+      "mktcap": 99.76,
       "net_inflow": 0.00704026
     },
     {
@@ -15947,7 +15947,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 62.03,
+      "mktcap": 59.98,
       "net_inflow": -0.30745202
     },
     {
@@ -15965,7 +15965,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 25.15,
+      "mktcap": 24.77,
       "net_inflow": -0.0960535
     },
     {
@@ -15983,7 +15983,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 446.26,
+      "mktcap": 439.44,
       "net_inflow": -1.01744208
     },
     {
@@ -16001,7 +16001,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 14.95,
+      "mktcap": 14.42,
       "net_inflow": -0.00660471
     },
     {
@@ -16019,7 +16019,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 24.36,
+      "mktcap": 23.49,
       "net_inflow": 0.01590168
     },
     {
@@ -16037,7 +16037,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 69.52,
+      "mktcap": 68.23,
       "net_inflow": -0.00469225
     },
     {
@@ -16055,7 +16055,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-01",
-      "mktcap": 278.31,
+      "mktcap": 280.87,
       "net_inflow": 1.69966528
     },
     {
@@ -16073,7 +16073,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-21",
-      "mktcap": 87.22,
+      "mktcap": 84.37,
       "net_inflow": -2.160568
     },
     {
@@ -16091,7 +16091,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 153.98,
+      "mktcap": 153.14,
       "net_inflow": -0.03502167
     },
     {
@@ -16109,7 +16109,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 39.96,
+      "mktcap": 39.22,
       "net_inflow": -0.02246595
     },
     {
@@ -16127,7 +16127,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 30.36,
+      "mktcap": 29.27,
       "net_inflow": 0.01828678
     },
     {
@@ -16145,7 +16145,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 357.45,
+      "mktcap": 376.95,
       "net_inflow": 8.56278256
     },
     {
@@ -16163,7 +16163,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 81.33,
+      "mktcap": 79.52,
       "net_inflow": 0.01998372
     },
     {
@@ -16181,7 +16181,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 394.04,
+      "mktcap": 384.79,
       "net_inflow": 0.12072955
     },
     {
@@ -16199,7 +16199,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-14",
-      "mktcap": 69.02,
+      "mktcap": 62.93,
       "net_inflow": -0.12309143
     },
     {
@@ -16217,7 +16217,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 37.46,
+      "mktcap": 36.51,
       "net_inflow": -0.00872401
     },
     {
@@ -16235,7 +16235,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-17",
-      "mktcap": 378.88,
+      "mktcap": 375.4,
       "net_inflow": -0.50146276
     },
     {
@@ -16253,7 +16253,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 34.41,
+      "mktcap": 34.2,
       "net_inflow": 0.01863538
     },
     {
@@ -16271,7 +16271,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 229.1,
+      "mktcap": 226.81,
       "net_inflow": -0.16353438
     },
     {
@@ -16289,7 +16289,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 26.97,
+      "mktcap": 25.97,
       "net_inflow": -0.1226057
     },
     {
@@ -16307,7 +16307,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 72.84,
+      "mktcap": 71.56,
       "net_inflow": -0.02582381
     },
     {
@@ -16325,7 +16325,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 45.42,
+      "mktcap": 43.4,
       "net_inflow": -0.03659506
     },
     {
@@ -16343,7 +16343,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 120.52,
+      "mktcap": 117.5,
       "net_inflow": -0.02797247
     },
     {
@@ -16361,7 +16361,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 40.17,
+      "mktcap": 39.24,
       "net_inflow": -0.13525875
     },
     {
@@ -16379,7 +16379,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 79.72,
+      "mktcap": 77.09,
       "net_inflow": 0.17767702
     },
     {
@@ -16397,7 +16397,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 41.69,
+      "mktcap": 40.4,
       "net_inflow": 0.15836247
     },
     {
@@ -16415,7 +16415,7 @@
       "status": "已流出",
       "is_blue": true,
       "updated": "2026-09-08",
-      "mktcap": 1669.46,
+      "mktcap": 1625.24,
       "net_inflow": -0.07906544
     },
     {
@@ -16433,7 +16433,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 54.52,
+      "mktcap": 54.48,
       "net_inflow": 0.01009103
     },
     {
@@ -16451,7 +16451,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 180.19,
+      "mktcap": 173.77,
       "net_inflow": -0.09518898
     },
     {
@@ -16469,7 +16469,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-01",
-      "mktcap": 242.93,
+      "mktcap": 236.47,
       "net_inflow": -0.12214038
     },
     {
@@ -16487,7 +16487,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 115.53,
+      "mktcap": 111.84,
       "net_inflow": -0.07905828
     },
     {
@@ -16505,7 +16505,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 82.81,
+      "mktcap": 81.44,
       "net_inflow": -0.47437132
     },
     {
@@ -16523,7 +16523,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 27.23,
+      "mktcap": 26.04,
       "net_inflow": 0.12848509
     },
     {
@@ -16541,7 +16541,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 24.57,
+      "mktcap": 23.68,
       "net_inflow": -0.0762748
     },
     {
@@ -16559,7 +16559,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 1692.74,
+      "mktcap": 1656.26,
       "net_inflow": -0.01644078
     },
     {
@@ -16577,7 +16577,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 46.17,
+      "mktcap": 43.36,
       "net_inflow": -0.70718002
     },
     {
@@ -16595,7 +16595,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 463.78,
+      "mktcap": 471.24,
       "net_inflow": 0.01745535
     },
     {
@@ -16613,7 +16613,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 40.37,
+      "mktcap": 39.56,
       "net_inflow": -0.13806334
     },
     {
@@ -16631,7 +16631,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 66.03,
+      "mktcap": 64.94,
       "net_inflow": -0.27165076
     },
     {
@@ -16649,7 +16649,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 186.92,
+      "mktcap": 181.9,
       "net_inflow": -0.88512372
     },
     {
@@ -16667,7 +16667,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 28.74,
+      "mktcap": 27.86,
       "net_inflow": -0.00368952
     },
     {
@@ -16685,7 +16685,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 85.53,
+      "mktcap": 85.62,
       "net_inflow": -0.0997649
     },
     {
@@ -16703,7 +16703,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 70.96,
+      "mktcap": 68.29,
       "net_inflow": -0.06556248
     },
     {
@@ -16721,7 +16721,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 39.3,
+      "mktcap": 37.67,
       "net_inflow": 0.00575348
     },
     {
@@ -16739,7 +16739,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 195.54,
+      "mktcap": 195.01,
       "net_inflow": 1.14613608
     },
     {
@@ -16757,7 +16757,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 39.89,
+      "mktcap": 39.36,
       "net_inflow": 0.00663363
     },
     {
@@ -16775,7 +16775,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 151.9,
+      "mktcap": 154.83,
       "net_inflow": 0.22977214
     },
     {
@@ -16793,7 +16793,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 29.09,
+      "mktcap": 27.22,
       "net_inflow": 0.87610738
     },
     {
@@ -16811,7 +16811,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 139.6,
+      "mktcap": 134.12,
       "net_inflow": -0.23438102
     },
     {
@@ -16829,7 +16829,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 44.41,
+      "mktcap": 42.98,
       "net_inflow": 0.01601935
     },
     {
@@ -16847,7 +16847,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 359.4,
+      "mktcap": 350.65,
       "net_inflow": -0.46256756
     },
     {
@@ -16865,7 +16865,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 99.34,
+      "mktcap": 93.22,
       "net_inflow": -0.06563912
     },
     {
@@ -16883,7 +16883,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 36.87,
+      "mktcap": 35.11,
       "net_inflow": 0.02941993
     },
     {
@@ -16901,7 +16901,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 25.69,
+      "mktcap": 25.41,
       "net_inflow": 0.16982816
     },
     {
@@ -16919,7 +16919,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 36.28,
+      "mktcap": 35.82,
       "net_inflow": 0.06779393
     },
     {
@@ -16937,7 +16937,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 37.87,
+      "mktcap": 35.82,
       "net_inflow": 0.11794036
     },
     {
@@ -16955,7 +16955,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 297.96,
+      "mktcap": 299.99,
       "net_inflow": 12.6927536
     },
     {
@@ -16973,7 +16973,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-01",
-      "mktcap": 672.29,
+      "mktcap": 655.74,
       "net_inflow": -1.30422796
     },
     {
@@ -16991,7 +16991,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 62.29,
+      "mktcap": 64.09,
       "net_inflow": 1.39881882
     },
     {
@@ -17009,7 +17009,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-08-19",
-      "mktcap": 533.07,
+      "mktcap": 516.87,
       "net_inflow": -0.3798219
     },
     {
@@ -17027,7 +17027,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 45.99,
+      "mktcap": 45.77,
       "net_inflow": -0.07052738
     },
     {
@@ -17045,7 +17045,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 228.05,
+      "mktcap": 219.82,
       "net_inflow": 0.04678155
     },
     {
@@ -17063,7 +17063,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 93.59,
+      "mktcap": 89.75,
       "net_inflow": -0.07864539
     },
     {
@@ -17081,7 +17081,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 1017.43,
+      "mktcap": 1041.79,
       "net_inflow": 0.62676494
     },
     {
@@ -17099,7 +17099,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-18",
-      "mktcap": 283.5,
+      "mktcap": 279.62,
       "net_inflow": -0.28402135
     },
     {
@@ -17117,7 +17117,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 386.05,
+      "mktcap": 380.04,
       "net_inflow": 0.15669282
     },
     {
@@ -17135,7 +17135,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 43.75,
+      "mktcap": 42.41,
       "net_inflow": -0.0697059
     },
     {
@@ -17153,7 +17153,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 66.4,
+      "mktcap": 66.07,
       "net_inflow": -0.00443471
     },
     {
@@ -17171,7 +17171,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 33.56,
+      "mktcap": 33.33,
       "net_inflow": -0.03494032
     },
     {
@@ -17189,7 +17189,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 121.43,
+      "mktcap": 116.62,
       "net_inflow": -0.26717914
     },
     {
@@ -17207,7 +17207,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-08",
-      "mktcap": 77.22,
+      "mktcap": 73.24,
       "net_inflow": -0.75024439
     },
     {
@@ -17225,7 +17225,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-05",
-      "mktcap": 58.97,
+      "mktcap": 57.16,
       "net_inflow": -0.00665127
     },
     {
@@ -17243,7 +17243,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-10-01",
-      "mktcap": 13.92,
+      "mktcap": 14.3,
       "net_inflow": 0.00693427
     },
     {
@@ -17261,7 +17261,7 @@
       "status": "已流出",
       "is_blue": false,
       "updated": "2026-09-16",
-      "mktcap": 19.03,
+      "mktcap": 18.8,
       "net_inflow": 0.0102263
     }
   ],
